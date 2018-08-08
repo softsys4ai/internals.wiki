@@ -1,4 +1,4 @@
-#Lab info
+# Lab info
 M. Bert Storey Engineering And Innovation Center, room# 2212
 
 # Printer
