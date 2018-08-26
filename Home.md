@@ -10,7 +10,7 @@ github: pooyanjamshidi
 
 Skype: pooyan.jamshidi
 
-Office: Innovation 2207
+Office: 2207
 
 Emergency Phone number: +1 (412) 519-8405
 
