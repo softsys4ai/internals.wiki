@@ -27,7 +27,7 @@ I recommend that you create your own web page and tell me the link. i recommend 
 
 It is worth tracking certain events for your web page or CV. This does not have to be public, but you will need it at some point anyway. It's easier to collect this information while it is happening instead of reconstructing it later. This may include:
 
- * Any accepted or published papers, preferably with full information as DIO, pages, publisher, acceptance rate, etc
+ * Any accepted or published papers, preferably with full information as DOI, pages, publisher, acceptance rate, etc
  * Any reviewing you performed (invited by somebody or as a PC member)
  * Any talks you have given, especially invited talks
  * Teaching: TAing, guest lectures etc
