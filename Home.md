@@ -23,7 +23,7 @@ Emergency Phone number: +1 (412) 519-8405
 
 ### Web pages and CV
 
-I recommend that you create your own web page and tell me the link. i recommend to use [HitHub pages](https://pages.github.com/). You can see mine as an example, but there are many other templates out there you can use.
+I recommend that you create your own web page and tell me the link. i recommend to use [GitHub pages](https://pages.github.com/). You can see mine as an example, but there are many other templates out there you can use.
 
 It is worth tracking certain events for your web page or CV. This does not have to be public, but you will need it at some point anyway. It's easier to collect this information while it is happening instead of reconstructing it later. This may include:
 
