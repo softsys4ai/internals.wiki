@@ -45,9 +45,9 @@ These are resources for running experiments, I will add more of these later. Ple
 
 ### github
 
-I recommend hosting projects on github (with an education account also private repositories are possible). In addition to the function as collaboration tool, this serves as a log and backup. Please learn how to use git fluently (branches, forking, merging, stashing etc).
+I recommend hosting projects on GitHub. You can create private repositories on the [lab GitHub](https://github.com/softsys4ai). In addition to the function as a collaboration tool, this serves as a log and backup. Please learn how to use git fluently (branches, forking, merging, stashing etc). 
 
-I recommend using the github features like issue tracking and wikis where appropriate.
+I recommend using the GitHub features like issue tracking and wikis where appropriate.
 
 ### latex/bibtex
 If you do not know latex, you will have to eventually learn it. We write all papers in latex/pdftex.
