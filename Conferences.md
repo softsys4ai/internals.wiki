@@ -1,17 +1,17 @@
 Here is a list of conferences that we typically submit:
 * Software Engineering:
-1. ICSE (International Conference on Software Engineering)
-2. ESEC/FSE
-3. ASE
-4. SEAMS
+1. ICSE (Late August)
+2. ESEC/FSE (Early March)
+3. ASE (Late April)
+4. SEAMS (Mid January)
 
 * Systems:
-5. NSDI
-6. SysML
-7. ASPLOS
-8. EuroSys
-9. PODC
-10. OSDI
+5. NSDI (Late May)
+6. SysML (Late Sept)
+7. ASPLOS (Late July)
+8. EuroSys (Late Sept)
+9. PODC (Mid February)
+10. OSDI (Late April)
 
 
 
