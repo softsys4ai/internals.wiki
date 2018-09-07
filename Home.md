@@ -16,6 +16,9 @@ Emergency Phone number: +1 (412) 519-8405
 
 ### Yang
 ### Edward
+GitHub: etsien
+email: edward.tsien@gmail.com
+Emergency Phone: (617) 584-5243
 ### Rick
 ### Shahriar
 
