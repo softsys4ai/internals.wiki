@@ -23,6 +23,8 @@ email: edward.tsien@gmail.com
 Emergency Phone: (617) 584-5243
 ### Rick
 
+Email:kingxinrui@outlook.com
+
 github: glard
 
 Office: 2212
