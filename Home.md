@@ -22,6 +22,12 @@ email: edward.tsien@gmail.com
 
 Emergency Phone: (617) 584-5243
 ### Rick
+
+github: glard
+
+Office: 2212
+
+Emergency Phone number: +1 (803) 636-3628
 ### Shahriar
 
 ## Tools and misc
