@@ -35,7 +35,11 @@ email: mdshahriariqbal@knights.ucf.edu
 
 github: iqbal128855
 
-phone: (832) 908 5745
+Skype: mdshahriariqbal
+
+Office: 2212
+
+Emergency Phone Number: +1 (832)-908 5745
 
 ## Tools and misc
 
