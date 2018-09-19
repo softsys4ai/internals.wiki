@@ -9,9 +9,10 @@ Here is a list of conferences that we typically submit:
 5. NSDI (Late May)
 6. SysML (Late Sept)
 7. ASPLOS (Late July)
-8. EuroSys (Late Sept)
+8. EuroSys (Late September)
 9. PODC (Mid February)
 10. OSDI (Late April)
+11. ICPC (Mid October)
 
 
 
