@@ -15,6 +15,13 @@ Office: 2207
 Emergency Phone number: +1 (412) 519-8405
 
 ### Yang
+
+GitHub: kevinren12138
+
+email: yren@email.sc.edu
+
+Emergency Phone: (201) 273-2960
+
 ### Edward
 GitHub: etsien
 
