@@ -16,5 +16,9 @@ Here is a list of conferences that we typically submit:
 ### Performance:
 11. ICPE (Mid October)
 
+### ML:
+12. NIPS
+13. ICML
+
 
 
