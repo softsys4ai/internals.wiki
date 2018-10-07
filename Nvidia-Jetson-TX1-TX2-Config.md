@@ -40,7 +40,7 @@ The instructions for flashing os and installing necessary software are listed be
 4. Install ssh-askpass. This is very important as once the flashing is done the jetpack will ask you for remote system (Jetson TX1/TX2) ip, username and password. Without this step it will get stuck and will not get installed correctly.  
 -- command: sudo apt-get install ssh-askpass-gnome ssh-askpass  
 
-5. Now use 
+5. Run the installer  
 -- command: ./JetPack-L4T-3.3-linux-x64_b39.run (Do not use sudo)  
 
 This would start installing Jetpack on your host and will show the progress using a Nvidia Component Manager. 
@@ -66,7 +66,7 @@ Use the following command to make sure your Jetson TX1/TX2 is reachable from you
 -- command: ping jetson_ip_address   
 This time it will install all the necessary software. Once the softwares are installed now you may be interested in using tensorflow/caffe/pytorch etc.
 
-Use the following
+Use the following  
 -- command: sudo apt-get install python-setuptools (for python 2.7)  
 -- command: sudo apt-get install python-pip    
 
