@@ -7,8 +7,8 @@ Once you open the Jetson TX1/TX2 box please perform the following steps to load 
 4. Power on the Jetson TX1/TX2 board using the supplied AC Adapter and press the Power button. 
 
 This will bring up a command terminal and prompt for password.
-password for user nvidia: nvidia
-password for user ubuntu: ubuntu 
+Password for user nvidia: nvidia
+Password for user ubuntu: ubuntu 
 
 Then execute the following commands on you terminal.
 
