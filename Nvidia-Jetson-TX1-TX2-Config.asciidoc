@@ -73,7 +73,7 @@ command: sudo apt-get install python-pip
 Tensorflow Installation:
 For Tensorflow: 
 command: sudo pip install --extra-index-url https://developer.download.nvidia.com/compute/redist/jp33 tensorflow-gpu
-You should be able to open a python interpreted to ensure tensorflow is running. 
+You should be able to open a python interpreter to ensure tensorflow is running. 
 
  
 
