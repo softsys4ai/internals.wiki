@@ -19,8 +19,8 @@ Here is a list of conferences that we typically submit:
 13. ICPE (Mid October)
 
 ### ML:
-14. NIPS
-15. ICML
+14. NIPS (Mid May)
+15. ICML (early February)
 
 
 
