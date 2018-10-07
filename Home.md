@@ -70,6 +70,12 @@ Having a blog or twitter account or similar visible on your web page does not hu
 
 * Name:	`tx1-1.cse.sc.edu`, Address: `10.173.131.120`
 
+* Name:	`tx1-2.cse.sc.edu`, Address: `10.173.131.122`
+
+* Name:	`tx2-1.cse.sc.edu`, Address: `10.173.131.121`
+
+
+
 These are resources for running experiments, I will add more of these later. Please let everybody in our lab (via mailing list) know when you are running experiments, so others do not run things at the same time.
 
 ### github
