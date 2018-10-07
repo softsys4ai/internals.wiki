@@ -1,4 +1,4 @@
-Un-boxing and Bringing up the Desktop GUI:
+**Un-boxing and Bringing up the Desktop GUI:**
 
 Once you open the Jetson TX1/TX2 box please perform the following steps to load the GUI. 
 1. Connect a monitor with Jetson TX1/TX2 using a HDMI cable.
@@ -21,7 +21,7 @@ Use:
 3. command: sudo reboot 
 Now you will have a desktop gui which will make your navigation easier. 
 
-Jetpack 3.3 Installation:
+**Jetpack 3.3 Installation:**
 
 Currently all the Jetson TX1/TX2 are using Jetpack 3.3. In order to configure Jetson TX1/TX2 you will need a host os and Jetson TX1/TX2. The installations are performed remotely from the host os because configuring own system dynamically cannot be performed on embedded architectures. 
 
@@ -70,7 +70,8 @@ Use the following
 command: sudo apt-get install python-setuptools (for python 2.7)
 command: sudo apt-get install python-pip 
 
-Tensorflow Installation:
+**Tensorflow Installation:**
+
 For Tensorflow: 
 command: sudo pip install --extra-index-url https://developer.download.nvidia.com/compute/redist/jp33 tensorflow-gpu
 You should be able to open a python interpreter to ensure tensorflow is running. 
