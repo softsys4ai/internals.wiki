@@ -1,14 +1,14 @@
 **Un-boxing and Bringing up the Desktop GUI:**
 
-Once you open the Jetson TX1/TX2 box please perform the following steps to load the GUI. 
+Once you open the Jetson TX1/TX2 box please perform the following steps to load the GUI.  
 1. Connect a monitor with Jetson TX1/TX2 using a HDMI cable.
 2. Use the USB 3.0 ports on Jetson TX1/TX2 board to connect your keyboard/mouse/pointing devices.
 3. Use an ethernet cable to connect Jetson TX1/TX2 to the network.
 4. Power on the Jetson TX1/TX2 board using the supplied AC Adapter and press the Power button. 
 
-This will bring up a command terminal and prompt for password.
-Password for user nvidia: nvidia
-Password for user ubuntu: ubuntu 
+This will bring up a command terminal and prompt for password.  
+--password for user nvidia: nvidia  
+--Password for user ubuntu: ubuntu 
 
 Then execute the following commands on you terminal.
 
