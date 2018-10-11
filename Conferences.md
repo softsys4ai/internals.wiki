@@ -14,6 +14,7 @@ Here is a list of conferences that we typically submit:
 10. OSDI (Late April)
 11. ATC (Early Jan)
 12. DSN (Late Nov)
+13. SoCC (Mid May)
 
 ### Performance:
 13. ICPE (Mid October)
@@ -21,6 +22,3 @@ Here is a list of conferences that we typically submit:
 ### ML:
 14. NIPS (Mid May)
 15. ICML (early February)
-
-
-
