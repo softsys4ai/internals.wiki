@@ -89,7 +89,7 @@ If you do not know latex, you will have to eventually learn it. We write all pap
 
 I recommend creating and curating a single BibTeX file that you can use up to your thesis, look at mine [here](https://github.com/pooyanjamshidi/mybibliography) as an example. Whenever you add an entry to the BibTeX file, ensure its completeness and consistency (e.g., use a consistent style to name and abbreviate conference proceedings). I recommend using string constants for conference names and publishers. I also recommend to provide consistent keys that you can remember or that follow specific patterns; I use ABC:CONF12 where ABC is the first letters of all last names of all authors, and CONF12 is the abbreviation for the conference/journal and year. I learned it from my advisor Christian Kaestner (CMU).
 
-**Sublime Text** has a pretty decent editor for Mac and other platforms (look at instructions on how to use forward and backward navigation between Tex file and pdf). I would recommend using **Overleaf** to share the draft of your papers with me. You cn
+**Sublime Text** has a pretty decent editor for Mac and other platforms (look at instructions on how to use forward and backward navigation between Tex file and pdf). I would recommend using **Overleaf** to share the draft of your papers with me. 
 
 When it comes to writing your thesis, you may want to look at resource [here] (http://gradschool.sc.edu/students/latex.asp?page=acad&sub=etd).
 
