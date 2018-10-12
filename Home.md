@@ -93,7 +93,7 @@ I recommend creating and curating a single BibTeX file that you can use up to yo
 
 When it comes to writing your thesis, you may want to look at resource [here] (http://gradschool.sc.edu/students/latex.asp?page=acad&sub=etd).
 
-### other tools
+### Other tools
 
 Be open to learning new programming languages (e.g. try functional programming).
 
