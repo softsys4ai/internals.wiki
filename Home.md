@@ -52,7 +52,7 @@ Emergency Phone Number: +1 (832)-908 5745
 
 ### Web pages and CV
 
-I recommend that you create your own web page and tell me the link. I recommend to use [GitHub pages](https://pages.github.com/). You can see mine as an example, but there are many other templates out there you can use.
+I recommend that you create your own web page and tell me the link. I recommend using [GitHub pages](https://pages.github.com/). You can see mine as an example, but there are many other templates out there you can use.
 
 It is worth tracking certain events for your web page or CV. This does not have to be public, but you will need it at some point anyway. It's easier to collect this information while it is happening instead of reconstructing it later. This may include:
 
@@ -80,16 +80,18 @@ These are resources for running experiments, I will add more of these later. Ple
 
 ### github
 
-I recommend hosting projects on GitHub. You can create private repositories on the [lab GitHub](https://github.com/softsys4ai). In addition to the function as a collaboration tool, this serves as a log and backup. Please learn how to use git fluently (branches, forking, merging, stashing etc). 
+I recommend hosting projects on GitHub. You can create private repositories on the [lab GitHub](https://github.com/softsys4ai). In addition to the function as a collaboration tool, this serves as a log and backup. Please learn how to use Git fluently (branches, forking, merging, stashing etc). 
 
-I recommend using the GitHub features like issue tracking and wikis where appropriate.
+I recommend using GitHub features like issue tracking and wikis where appropriate.
 
-### latex/bibtex
+### latex/BibTeX
 If you do not know latex, you will have to eventually learn it. We write all papers in latex/pdftex.
 
-I recommend creating and curating a single bibtex file that you can use up to your thesis, look at mine [here](https://github.com/pooyanjamshidi/mybibliography) as an example. Whenever you add an entry to the bibtex file, ensure its completeness and consistency (e.g., use a consistent style to name and abbreviate conference proceedings). I recommend to use string constants for conference names and publishers. I also recommend to provide consistent keys that you can remember or that follow specific patterns; I use ABC:CONF12 where ABC are the first letters of all last names of all authors, and CONF12 is the abbreviation for the conference/journal and year. I learned it from my advisor Christian Kaestner (CMU).
+I recommend creating and curating a single BibTeX file that you can use up to your thesis, look at mine [here](https://github.com/pooyanjamshidi/mybibliography) as an example. Whenever you add an entry to the BibTeX file, ensure its completeness and consistency (e.g., use a consistent style to name and abbreviate conference proceedings). I recommend using string constants for conference names and publishers. I also recommend to provide consistent keys that you can remember or that follow specific patterns; I use ABC:CONF12 where ABC is the first letters of all last names of all authors, and CONF12 is the abbreviation for the conference/journal and year. I learned it from my advisor Christian Kaestner (CMU).
 
-Sublime Text has a pretty decent editor for mac and other platforms (look at instructions how to use forward and backward navigation between Tex file and pdf).
+**Sublime Text** has a pretty decent editor for Mac and other platforms (look at instructions on how to use forward and backward navigation between Tex file and pdf). I would recommend using **Overleaf** to share the draft of your papers with me. You cn
+
+When it comes to writing your thesis, you may want to look at resource [here] (http://gradschool.sc.edu/students/latex.asp?page=acad&sub=etd).
 
 ### other tools
 
