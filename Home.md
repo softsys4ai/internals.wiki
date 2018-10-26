@@ -49,13 +49,15 @@ Office: 2212
 Emergency Phone Number: +1 (832)-908 5745
 ### Yuxiang Sun(Cherry)
 
-email: syuxiang@email.sc.edu
+Email: syuxiang@email.sc.edu
 
 Github account: SunCherry
 
 Skype: 15618814729
 
 Mobile phone: 803-319-7942
+
+Office: Room 2212, Storey Innovation Center
 
 ## Tools and misc
 
