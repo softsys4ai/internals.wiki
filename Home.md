@@ -55,7 +55,7 @@ Github account: SunCherry
 
 Skype: 15618814729
 
-Mobile phone: 803-319-7942
+Mobile phone: +1(803)-319-7942
 
 Office: Room 2212, Storey Innovation Center
 
