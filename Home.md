@@ -102,7 +102,8 @@ I recommend creating and curating a single BibTeX file that you can use up to yo
 
 **Sublime Text** has a pretty decent editor for Mac and other platforms (look at instructions on how to use forward and backward navigation between Tex file and pdf). I would recommend using **Overleaf** to share the draft of your papers with me. 
 
-When it comes to writing your thesis, you may want to look at resource [here] (http://gradschool.sc.edu/students/latex.asp?page=acad&sub=etd).
+When it comes to writing your thesis, you may want to look at resource [here](http://gradschool.sc.edu/students/latex.asp?page=acad&sub=etd) and [here](https://github.com/Inventitech/phd-thesis-template).
+
 
 ### Other tools
 
