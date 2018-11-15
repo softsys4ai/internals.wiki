@@ -76,7 +76,7 @@ It is worth tracking certain events for your web page or CV. This does not have 
 Having a blog or twitter account or similar visible on your web page does not hurt.
 
 
-### NVidia TK1 and TX1
+### NVidia TK1, TX1, TX2 and Xavier AGX
 * Name:	`tk1.cse.sc.edu`, Address: `10.173.131.119`
 
 * Name:	`tx1-1.cse.sc.edu`, Address: `10.173.131.120`
@@ -84,6 +84,8 @@ Having a blog or twitter account or similar visible on your web page does not hu
 * Name:	`tx1-2.cse.sc.edu`, Address: `10.173.131.122`
 
 * Name:	`tx2-1.cse.sc.edu`, Address: `10.173.131.121`
+
+* Name:	`xavier1.cse.sc.edu`, Address: `10.173.131.123`
 
 
 
