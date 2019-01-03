@@ -47,7 +47,7 @@ Skype: mdshahriariqbal
 Office: 2212
 
 Emergency Phone Number: +1 (832)-908 5745
-### Yuxiang Sun(Cherry)
+### Yuxiang Sun (Cherry)
 
 Email: syuxiang@email.sc.edu
 
