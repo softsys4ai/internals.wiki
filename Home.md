@@ -59,6 +59,18 @@ Mobile phone: +1(803)-319-7942
 
 Office: Room 2212, Storey Innovation Center
 
+### Jianhai Su (Kevin)
+
+Web: https://oceank.github.io/
+
+Email: suj@email.sc.edu
+
+Github account: oceank
+
+Mobile phone: +1(803)-381-1581
+
+Office: Room 2212, Storey Innovation Center
+
 ## Tools and misc
 
 ### Web pages and CV
