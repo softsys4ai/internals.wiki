@@ -5,7 +5,7 @@ First, the research poster template and sample are provided in the last bullet o
  
 https://sc.edu/study/colleges_schools/engineering_and_computing/my_cec/forms/index.php
  
-Second, Rebecca Sisk (copied) works for the college and handles the printing of these research posters. 
+Second, Rebecca Sisk works for the college and handles the printing of these research posters. 
  
 If you have any questions related to the creation and printing of research posters, please contact Katie Haon (copied).  If you need a QR code or a shortened URL on the poster to lead viewers to the internet, then please send her the URL.
  
