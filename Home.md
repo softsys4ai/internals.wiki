@@ -120,6 +120,14 @@ When it comes to writing your thesis, you may want to look at resource [here](ht
 
 **Modular LaTeX projects**: [paper](https://en.wikibooks.org/wiki/LaTeX/Modular_Documents), [thesis](https://www.overleaf.com/learn/latex/How_to_Write_a_Thesis_in_LaTeX_(Part_1):_Basic_Structure)
 
+Please structure your documents like this:
+```
+ ./main.tex
+ ./mystyle.sty
+ ./tex/
+ ./img/
+ ./data/
+```
 
 ### Other tools
 
