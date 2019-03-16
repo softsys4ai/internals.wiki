@@ -103,13 +103,13 @@ Having a blog or twitter account or similar visible on your web page does not hu
 
 These are resources for running experiments, I will add more of these later. Please let everybody in our lab (via mailing list) know when you are running experiments, so others do not run things at the same time.
 
-### github
+### Github
 
 I recommend hosting projects on GitHub. You can create private repositories on the [lab GitHub](https://github.com/softsys4ai). In addition to the function as a collaboration tool, this serves as a log and backup. Please learn how to use Git fluently (branches, forking, merging, stashing etc). 
 
 I recommend using GitHub features like issue tracking and wikis where appropriate.
 
-### latex/BibTeX
+### LaTeX/BibTeX
 If you do not know latex, you will have to eventually learn it. We write all papers in latex/pdftex.
 
 I recommend creating and curating a single BibTeX file that you can use up to your thesis, look at mine [here](https://github.com/pooyanjamshidi/mybibliography) as an example. Whenever you add an entry to the BibTeX file, ensure its completeness and consistency (e.g., use a consistent style to name and abbreviate conference proceedings). I recommend using string constants for conference names and publishers. I also recommend to provide consistent keys that you can remember or that follow specific patterns; I use ABC:CONF12 where ABC is the first letters of all last names of all authors, and CONF12 is the abbreviation for the conference/journal and year. I learned it from my advisor Christian Kaestner (CMU).
@@ -117,6 +117,8 @@ I recommend creating and curating a single BibTeX file that you can use up to yo
 **Sublime Text** has a pretty decent editor for Mac and other platforms (look at instructions on how to use forward and backward navigation between Tex file and pdf). I would recommend using **Overleaf** to share the draft of your papers with me. 
 
 When it comes to writing your thesis, you may want to look at resource [here](http://gradschool.sc.edu/students/latex.asp?page=acad&sub=etd) and [here](https://github.com/Inventitech/phd-thesis-template).
+
+**Modular LaTeX projects**: [paper](https://en.wikibooks.org/wiki/LaTeX/Modular_Documents), [thesis](https://www.overleaf.com/learn/latex/How_to_Write_a_Thesis_in_LaTeX_(Part_1):_Basic_Structure)
 
 
 ### Other tools
