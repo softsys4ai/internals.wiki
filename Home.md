@@ -134,3 +134,5 @@ Please structure your documents like this:
 Be open to learning new programming languages (e.g. try functional programming).
 
 Google docs is great for drafts and collaborative editing.
+
+[arXiv LaTeX Cleaner](https://github.com/google-research/arxiv-latex-cleaner)
