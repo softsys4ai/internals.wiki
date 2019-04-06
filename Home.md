@@ -71,6 +71,14 @@ Mobile phone: +1(803)-381-1581
 
 Office: Room 2212, Storey Innovation Center
 
+### Peter Mourfield
+
+Email: peter.mourfield@gmail.com
+
+Github account: peter-mourfield
+
+Mobile phone: +1(706)-832-0500
+
 ## Tools and misc
 
 ### Web pages and CV
