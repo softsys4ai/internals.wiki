@@ -128,6 +128,9 @@ Please structure your documents like this:
  ./img/
  ./data/
 ```
+# Some cool LaTeX tools
+* [arXiv LaTeX Cleaner](https://github.com/google-research/arxiv-latex-cleaner)
+* [mathpix](https://mathpix.com/)
 
 ### Other tools
 
@@ -135,4 +138,3 @@ Be open to learning new programming languages (e.g. try functional programming).
 
 Google docs is great for drafts and collaborative editing.
 
-[arXiv LaTeX Cleaner](https://github.com/google-research/arxiv-latex-cleaner)
