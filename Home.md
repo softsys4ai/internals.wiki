@@ -73,6 +73,8 @@ Office: Room 2212, Storey Innovation Center
 
 ### Peter Mourfield
 
+Web: https://peter-mourfield.github.io
+
 Email: peter.mourfield@gmail.com
 
 Github account: [peter-mourfield](https://github.com/peter-mourfield)
