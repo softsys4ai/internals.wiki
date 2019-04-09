@@ -132,7 +132,7 @@ Please structure your documents like this:
  ./img/
  ./data/
 ```
-# Some cool LaTeX tools
+# LaTeX tools
 * [arXiv LaTeX Cleaner](https://github.com/google-research/arxiv-latex-cleaner)
 * [mathpix](https://mathpix.com/)
 
