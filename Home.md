@@ -22,12 +22,6 @@ email: yren@email.sc.edu
 
 Emergency Phone: (201) 273-2960
 
-### Edward
-GitHub: etsien
-
-email: edward.tsien@gmail.com
-
-Emergency Phone: (617) 584-5243
 ### Rick
 
 Email:kingxinrui@outlook.com
