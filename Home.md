@@ -136,6 +136,11 @@ Please structure your documents like this:
 * [arXiv LaTeX Cleaner](https://github.com/google-research/arxiv-latex-cleaner)
 * [mathpix](https://mathpix.com/)
 
+### Writing
+Please read the following book:
+* The Elements of Style
+* Dreyer’s English: An Utterly Correct Guide to Clarity and Style
+
 ### Other tools
 
 Be open to learning new programming languages (e.g. try functional programming).
