@@ -15,11 +15,12 @@ Here is a list of conferences that we typically submit:
 11. ATC (Early Jan)
 12. DSN (Late Nov)
 13. SoCC (Mid May)
+14. DEBS (Early Feb)
 
 ### Performance:
-14. ICPE (Mid October)
+15. ICPE (Mid October)
 
 ### AI/ML:
-15. NIPS (Mid May)
-16. ICML (early February)
-17. AAAI (Late August)
+16. NIPS (Mid May)
+17. ICML (early February)
+18. AAAI (Late August)
