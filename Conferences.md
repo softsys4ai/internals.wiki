@@ -6,7 +6,7 @@ Here is a list of conferences that we typically submit:
 4. SEAMS (Mid January)
 
 ### Systems:
-5. NSDI (Late May)
+5. NSDI (Late May, Late Sept)
 6. SysML (Late Sept)
 7. ASPLOS (Late July)
 8. EuroSys (Late September)
