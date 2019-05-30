@@ -93,6 +93,14 @@ Having a blog or twitter account or similar visible on your web page does not hu
 
 * Name:	`xavier1.cse.sc.edu`, Address: `10.173.131.123`
 
+* Name:   `nano1.cse.sc.edu`, Address: `10.173.131.124`
+
+* Name:   `nano2.cse.sc.edu`, Address: `10.173.131.125`
+
+* Name:   `nano3.cse.sc.edu`, Address: `10.173.131.126`
+
+* Name:   `nano4.cse.sc.edu`, Address: `10.173.131.127`
+
 * Name:   `coraldev1.cse.sc.edu`, Address: `10.173.131.128`
 
 * Name:   `coraldev2.cse.sc.edu`, Address: `10.173.131.129`
