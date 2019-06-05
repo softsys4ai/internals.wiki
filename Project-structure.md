@@ -3,6 +3,6 @@ Some tools/practices that I found useful to build a reproducible workflow for ou
 
 **Please extend this list**
 * **Project structure**: [Cookiecutter Data Science](https://drivendata.github.io/cookiecutter-data-science/)
-This is a comprehensive structure, you can obviously diverge from this slightly, but I strongly recommend to follow this structure or any other structure that you find useful for your projects, here is one more example for [PyTorch projects](https://github.com/victoresque/pytorch-template/blob/master/README.md#using-multiple-gpu).
+- This is a comprehensive structure, you can obviously diverge from this slightly, but I strongly recommend to follow this structure or any other structure that you find useful for your projects, here is one more example for [PyTorch projects](https://github.com/victoresque/pytorch-template/blob/master/README.md#using-multiple-gpu).
 * **Version control for ML** (like github for ML): [DVC](https://dvc.org/)
 * **Managing ML models**: [ModelDB](https://mitdbg.github.io/modeldb/)
