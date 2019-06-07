@@ -148,3 +148,6 @@ Be open to learning new programming languages (e.g. try functional programming).
 
 Google docs is great for drafts and collaborative editing.
 
+### Equipments
+* [Consolidated Services](https://sc.edu/about/offices_and_divisions/purchasing/consolidated_services/index.php)
+
