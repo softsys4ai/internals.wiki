@@ -77,6 +77,7 @@ For Tensorflow:
 You should be able to open a python interpreter to ensure tensorflow is running. 
 
 **Tensorflow & Keras install for jetson Xavier & Nano devices**
+
 -- command: sudo apt-get install python3-venv
 
 -- command: python3 -m venv your_env
