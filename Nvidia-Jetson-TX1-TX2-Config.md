@@ -80,12 +80,20 @@ You should be able to open a python interpreter to ensure tensorflow is running.
 -- command: sudo apt-get install python3-venv
 
 -- command: python3 -m venv your_env
+
 -- command: source your_env/bin/activate
+
 -- command: pip3 install Cython pandas
+
 -- command: sudo apt-get install libhdf5-serial-dev libhdf5-dev
+
 -- command: sudo apt-get install libblas3 liblapack3 liblapack-dev libblas-dev
+
 -- command: sudo apt-get install gfortran
+
 -- command: wget https://developer.download.nvidia.com/compute/redist/jp/v42/tensorflow-gpu/tensorflow_gpu-1.13.1+nv19.3-cp36-cp36m-linux_aarch64.whl
+
 -- command: pip3 install tensorflow_gpu-1.13.1+nv19.3-cp36-cp36m-linux_aarch64.whl
+
 -- command: pip3 install keras
 
