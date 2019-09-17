@@ -81,34 +81,7 @@ It is worth tracking certain events for your web page or CV. This does not have 
  * Teaching: TAing, guest lectures etc
  * Awards
 
-Having a blog or twitter account or similar visible on your web page does not hurt.
-
-
-### NVidia TK1, TX1, TX2 and Xavier AGX
-* Name:	`tk1.cse.sc.edu`, Address: `10.173.131.119`
-
-* Name:	`tx1-1.cse.sc.edu`, Address: `10.173.131.120`
-
-* Name:	`tx1-2.cse.sc.edu`, Address: `10.173.131.122`
-
-* Name:	`tx2-1.cse.sc.edu`, Address: `10.173.131.121`
-
-* Name:	`xavier1.cse.sc.edu`, Address: `10.173.131.123`
-
-* Name:   `nano1.cse.sc.edu`, Address: `10.173.131.124`
-
-* Name:   `nano2.cse.sc.edu`, Address: `10.173.131.125`
-
-* Name:   `nano3.cse.sc.edu`, Address: `10.173.131.126`
-
-* Name:   `nano4.cse.sc.edu`, Address: `10.173.131.127`
-
-* Name:   `coraldev1.cse.sc.edu`, Address: `10.173.131.128`
-
-* Name:   `coraldev2.cse.sc.edu`, Address: `10.173.131.129`
-
-
-These are resources for running experiments, I will add more of these later. Please let everybody in our lab (via mailing list) know when you are running experiments, so others do not run things at the same time.
+Having a blog or twitter account or similar visible on your web page does not hurt
 
 ### Github
 
