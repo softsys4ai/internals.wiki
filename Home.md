@@ -114,40 +114,6 @@ I recommend hosting projects on GitHub. You can create private repositories on t
 
 I recommend using GitHub features like issue tracking and wikis where appropriate.
 
-### LaTeX/BibTeX
-If you do not know latex, you will have to eventually learn it. We write all papers in latex/pdftex.
-
-I recommend creating and curating a single BibTeX file that you can use up to your thesis, look at mine [here](https://github.com/pooyanjamshidi/mybibliography) as an example. Whenever you add an entry to the BibTeX file, ensure its completeness and consistency (e.g., use a consistent style to name and abbreviate conference proceedings). I recommend using string constants for conference names and publishers. I also recommend to provide consistent keys that you can remember or that follow specific patterns; I use ABC:CONF12 where ABC is the first letters of all last names of all authors, and CONF12 is the abbreviation for the conference/journal and year. I learned it from my advisor Christian Kaestner (CMU).
-
-**Sublime Text** has a pretty decent editor for Mac and other platforms (look at instructions on how to use forward and backward navigation between Tex file and pdf). I would recommend using **Overleaf** to share the draft of your papers with me. 
-
-When it comes to writing your thesis, you may want to look at resource [here](http://gradschool.sc.edu/students/latex.asp?page=acad&sub=etd) and [here](https://github.com/Inventitech/phd-thesis-template).
-
-**Modular LaTeX projects**: [paper](https://en.wikibooks.org/wiki/LaTeX/Modular_Documents), [thesis](https://www.overleaf.com/learn/latex/How_to_Write_a_Thesis_in_LaTeX_(Part_1):_Basic_Structure)
-
-Please structure your documents like this:
-```
- ./main.tex
- ./mystyle.sty
- ./tex/
- ./img/
- ./data/
-```
-### LaTeX tools
-* [arXiv LaTeX Cleaner](https://github.com/google-research/arxiv-latex-cleaner)
-* [mathpix](https://mathpix.com/)
-
-### Writing
-Please read the following book:
-* The Elements of Style
-* Dreyer’s English: An Utterly Correct Guide to Clarity and Style
-
-### Other tools
-
-Be open to learning new programming languages (e.g. try functional programming).
-
-Google docs is great for drafts and collaborative editing.
-
 ### Equipments
 * [Consolidated Services](https://sc.edu/about/offices_and_divisions/purchasing/consolidated_services/index.php)
 
