@@ -22,7 +22,7 @@ email: yren@email.sc.edu
 
 Emergency Phone: (201) 273-2960
 
-### Rick
+### Rui
 
 Email:kingxinrui@outlook.com
 
@@ -31,6 +31,7 @@ github: glard
 Office: 2212
 
 Emergency Phone number: +1 (803) 636-3628
+
 ### Shahriar
 email: mdshahriariqbal@knights.ucf.edu 
 
@@ -41,6 +42,7 @@ Skype: mdshahriariqbal
 Office: 2212
 
 Emergency Phone Number: +1 (832)-908 5745
+
 ### Yuxiang Sun (Cherry)
 
 Email: syuxiang@email.sc.edu
