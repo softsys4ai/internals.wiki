@@ -1,7 +1,7 @@
-# Reproducibility
+## Reproducibility
 [Cheecklist](http://www.cs.mcgill.ca/~jpineau/ReproducibilityChecklist.pdf)
 
-### LaTeX/BibTeX
+## LaTeX/BibTeX
 If you do not know latex, you will have to eventually learn it. We write all papers in latex/pdftex.
 
 I recommend creating and curating a single BibTeX file that you can use up to your thesis, look at mine [here](https://github.com/pooyanjamshidi/mybibliography) as an example. Whenever you add an entry to the BibTeX file, ensure its completeness and consistency (e.g., use a consistent style to name and abbreviate conference proceedings). I recommend using string constants for conference names and publishers. I also recommend to provide consistent keys that you can remember or that follow specific patterns; I use ABC:CONF12 where ABC is the first letters of all last names of all authors, and CONF12 is the abbreviation for the conference/journal and year. I learned it from my advisor Christian Kaestner (CMU).
@@ -20,16 +20,16 @@ Please structure your documents like this:
  ./img/
  ./data/
 ```
-### LaTeX tools
+## LaTeX tools
 * [arXiv LaTeX Cleaner](https://github.com/google-research/arxiv-latex-cleaner)
 * [mathpix](https://mathpix.com/)
 
-### Writing
+## Writing
 Please read the following book:
 * The Elements of Style
 * Dreyer’s English: An Utterly Correct Guide to Clarity and Style
 
-### Other tools
+## Other tools
 
 Be open to learning new programming languages (e.g. try functional programming).
 
