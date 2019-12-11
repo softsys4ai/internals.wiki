@@ -24,6 +24,9 @@ Please structure your documents like this:
 * [arXiv LaTeX Cleaner](https://github.com/google-research/arxiv-latex-cleaner)
 * [mathpix](https://mathpix.com/)
 
+## Plots
+* [altair](https://altair-viz.github.io/)
+
 ## Writing
 Please read the following book:
 * The Elements of Style
