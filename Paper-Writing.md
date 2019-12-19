@@ -32,6 +32,11 @@ Please read the following book:
 * The Elements of Style
 * Dreyer’s English: An Utterly Correct Guide to Clarity and Style
 
+## Math writing
+* https://math.mit.edu/~poonen/papers/writing.pdf
+* https://faculty.math.illinois.edu/~west/grammar.html
+
+
 ## Other tools
 
 Be open to learning new programming languages (e.g. try functional programming).
