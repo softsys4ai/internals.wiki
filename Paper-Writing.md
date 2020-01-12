@@ -33,6 +33,7 @@ Please read the following book:
 * Dreyer’s English: An Utterly Correct Guide to Clarity and Style
 
 ## Math writing
+Make sure you are aware of the current utilities I keep [here](https://github.com/pooyanjamshidi/texfiles).
 * https://math.mit.edu/~poonen/papers/writing.pdf
 * https://faculty.math.illinois.edu/~west/grammar.html
 
