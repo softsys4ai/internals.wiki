@@ -23,6 +23,7 @@ Please structure your documents like this:
 ## LaTeX tools
 * [arXiv LaTeX Cleaner](https://github.com/google-research/arxiv-latex-cleaner)
 * [mathpix](https://mathpix.com/)
+* [bayesnet](https://github.com/jluttine/tikz-bayesnet)
 
 ## Plots
 * [altair](https://altair-viz.github.io/)
