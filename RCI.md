@@ -55,7 +55,7 @@ yourExecutableScript.bash <argument1> ... <argumentN>
 If you want to deploy your task to any specific node, say `jamshidi-lab`, use `#SBATCH -p jamshidi-lab`. So, a sample job script that will be deployed to node `jamshidi-lab` should look like
 ```bash
 #!/usr/bin/bash
-#SBATCH --job-name=GPUTest
+#SBATCH --job-name=specify_working_node
 #SBATCH -n 1
 #SBATCH -N 1
 #SBATCH --output job%j.out
