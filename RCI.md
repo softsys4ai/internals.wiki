@@ -52,6 +52,21 @@ module load cuda/9.2 # match Tensorflow 1.12
 yourExecutableScript.bash <argument1> ... <argumentN>
 ```
 
+If you want to deploy your task to any specific node, say `jamshidi-lab`, use `#SBATCH -p jamshidi-lab`. So, a sample job script that will be deployed to `jamshidi-lab` should look like
+```bash
+#!/usr/bin/bash
+#SBATCH --job-name=GPUTest
+#SBATCH -n 1
+#SBATCH -N 1
+#SBATCH --output job%j.out
+#SBATCH --error job%j.err
+#SBATCH -p jamshidi-lab
+
+module load <pre-installed module>
+
+yourExecutableScript.bash <argument1> ... <argumentN>
+```
+
 # Basic Slurm commands
 * `sbatch gpu.bash # submit a GPU job`
 * `squeue -l -u <username> # list jobs under the user, <username>`
