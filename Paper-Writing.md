@@ -37,7 +37,7 @@ Please read the following book:
 Make sure you are aware of the current utilities I keep [here](https://github.com/pooyanjamshidi/texfiles).
 * https://math.mit.edu/~poonen/papers/writing.pdf
 * https://faculty.math.illinois.edu/~west/grammar.html
-
+* Citing software: https://www.ctan.org/tex-archive/macros/latex/contrib/biblatex-contrib/biblatex-software
 
 ## Other tools
 
