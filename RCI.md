@@ -75,4 +75,5 @@ yourExecutableScript.bash <argument1> ... <argumentN>
 For more detailed information of the usage, please refer to [the introduction of Slurm usage (U of SC Research Computing Center)](https://usc-rc.com/using-slurm/) and [the summary of slurm commands (slurm website)](https://slurm.schedmd.com/pdfs/summary.pdf)
 
 ## Info
-https://usc-rc.com/connecting-to-rci-systems/
+* https://usc-rc.com/connecting-to-rci-systems/
+* https://usc-rc.github.io/
