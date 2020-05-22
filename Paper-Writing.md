@@ -44,3 +44,7 @@ Make sure you are aware of the current utilities I keep [here](https://github.co
 Be open to learning new programming languages (e.g. try functional programming).
 
 Google docs is great for drafts and collaborative editing.
+
+# Project website
+I would strongly suggest, for each of your projects, you should create a website, e.g. [Athena](https://softsys4ai.github.io/athena/). There are tools for this, such as Jekyll and templates:
+* http://peterdesmet.com/petridish/
