@@ -1,1 +1,1 @@
-* https://cse.sc.edu/~rmaustin/csce215/resources/ssh.pdf
+* Instructions: https://cse.sc.edu/~rmaustin/csce215/resources/ssh.pdf
