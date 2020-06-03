@@ -33,7 +33,7 @@ Office: 2212
 Emergency Phone number: +1 (803) 636-3628
 
 ### Shahriar
-email: mdshahriariqbal@knights.ucf.edu 
+email: miqbal@email.sc.edu 
 
 github: iqbal128855
 
