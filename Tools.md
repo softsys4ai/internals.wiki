@@ -3,3 +3,4 @@
 * [Designing DNN](https://github.com/lutzroeder/netron)
 * [Other DNN design tools](https://www.quora.com/What-tools-are-good-for-drawing-neural-network-architecture-diagrams)
 * [ML Visuals](https://github.com/dair-ai/ml-visuals)
+* [R visualization](https://github.com/jorvlan/open-visualizations)
