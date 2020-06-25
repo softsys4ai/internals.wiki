@@ -48,3 +48,6 @@ Google docs is great for drafts and collaborative editing.
 # Project website
 I would strongly suggest, for each of your projects, you should create a website, e.g. [Athena](https://softsys4ai.github.io/athena/). There are tools for this, such as Jekyll and templates:
 * http://peterdesmet.com/petridish/
+
+# Response letter (for journal revisions)
+* [Template](https://fzenke.net/index.php/goodies/latex-rebuttal/)
