@@ -49,5 +49,22 @@ Google docs is great for drafts and collaborative editing.
 I would strongly suggest, for each of your projects, you should create a website, e.g. [Athena](https://softsys4ai.github.io/athena/). There are tools for this, such as Jekyll and templates:
 * http://peterdesmet.com/petridish/
 
+Here are some good examples:
+* https://sites.google.com/view/space-project-page
+* http://jbcordonnier.com/posts/attention-cnn/
+* https://magenta.tensorflow.org/ddsp
+* http://www.cs.toronto.edu/~tingwuwang/nervenet.html
+* https://sites.google.com/view/optionsofinterest
+* https://offline-rl.github.io/
+* https://nv-tlabs.github.io/gameGAN/
+* https://richzhang.github.io/PerceptualSimilarity/
+* https://roeiherz.github.io/AG2Video/
+* http://taskonomy.stanford.edu/
+
+
 ## Response letter (for journal revisions)
 * [Template](https://fzenke.net/index.php/goodies/latex-rebuttal/)
+
+## Homepage
+All Ph.D. students should have a nice homepage, here are some useful templates:
+* https://github.com/alshedivat/al-folio
