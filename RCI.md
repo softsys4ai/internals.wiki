@@ -52,8 +52,8 @@ module load cuda/9.2 # match Tensorflow 1.12
 yourExecutableScript.bash <argument1> ... <argumentN>
 ```
 
-## Specify a working node
-If you want to deploy your task to any specific node, say `jamshidi-lab`, use `#SBATCH -p jamshidi-lab`. So, a sample job script that will be deployed to node `jamshidi-lab` should look like
+## Specify a working partition
+If you want to deploy your task to any specific node, say `jamshidi-lab`, use `#SBATCH -p jamshidi-lab`. So, a sample job script that will be deployed in `jamshidi-lab` partition should look like
 ```bash
 #!/usr/bin/bash
 #SBATCH --job-name=specify_working_node
