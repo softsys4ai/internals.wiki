@@ -17,6 +17,7 @@ Here is a list of conferences that we typically submit:
 13. SoCC (Mid May)
 14. DEBS (Early Feb)
 15. ISCA (Early December)
+16. APSys (Workshop, Early June)
 
 ### Performance:
 16. ICPE (Mid October)
