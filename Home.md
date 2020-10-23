@@ -6,7 +6,7 @@ M. Bert Storey Engineering And Innovation Center, room# 2212
 
 web: https://pooyanjamshidi.github.io/
 
-github: pooyanjamshidi
+GitHub: pooyanjamshidi
 
 Skype: pooyan.jamshidi
 
@@ -14,23 +14,6 @@ Office: 2207
 
 Emergency Phone number: +1 (412) 519-8405
 
-### Yang
-
-GitHub: kevinren12138
-
-email: yren@email.sc.edu
-
-Emergency Phone: (201) 273-2960
-
-### Rui
-
-Email:kingxinrui@outlook.com
-
-github: glard
-
-Office: 2212
-
-Emergency Phone number: +1 (803) 636-3628
 
 ### Shahriar
 email: miqbal@email.sc.edu 
@@ -43,17 +26,6 @@ Office: 2212
 
 Emergency Phone Number: +1 (832)-908 5745
 
-### Yuxiang Sun (Cherry)
-
-Email: syuxiang@email.sc.edu
-
-Github account: SunCherry
-
-Skype: 15618814729
-
-Mobile phone: +1(803)-319-7942
-
-Office: Room 2212, Storey Innovation Center
 
 ### Jianhai Su (Kevin)
 
@@ -81,11 +53,11 @@ It is worth tracking certain events for your web page or CV. This does not have 
  * Teaching: TAing, guest lectures etc
  * Awards
 
-Having a blog or twitter account or similar visible on your web page does not hurt
+Having a blog or Twitter account or similar visible on your web page does not hurt
 
 ### Github
 
-I recommend hosting projects on GitHub. You can create private repositories on the [lab GitHub](https://github.com/softsys4ai). In addition to the function as a collaboration tool, this serves as a log and backup. Please learn how to use Git fluently (branches, forking, merging, stashing etc). 
+I recommend hosting projects on GitHub. You can create private repositories on the [lab GitHub](https://github.com/softsys4ai). In addition to the function as a collaboration tool, this serves as a log and backup. Please learn how to use Git fluently (branches, forking, merging, stashing, etc). 
 
 I recommend using GitHub features like issue tracking and wikis where appropriate.
 
