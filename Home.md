@@ -2,7 +2,7 @@
 M. Bert Storey Engineering And Innovation Center, room# 2212
 
 # Group info
-### Pooyan
+### Pooyan Jamshidi
 
 web: https://pooyanjamshidi.github.io/
 
@@ -15,7 +15,7 @@ Office: 2207
 Emergency Phone number: +1 (412) 519-8405
 
 
-### Shahriar
+### Shahriar Iqbal
 email: miqbal@email.sc.edu 
 
 github: iqbal128855
