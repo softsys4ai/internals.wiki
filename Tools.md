@@ -5,3 +5,5 @@
 * [ML Visuals](https://github.com/dair-ai/ml-visuals)
 * [R visualization](https://github.com/jorvlan/open-visualizations)
 * [Code documentation](https://pdoc3.github.io/pdoc/)
+* [Video Editting](https://www.openshot.org/)
+* [OBS](https://www.openshot.org/)
