@@ -20,6 +20,8 @@ email: miqbal@email.sc.edu
 
 github: iqbal128855
 
+Web: https://iqbal128855.github.io/
+
 Skype: mdshahriariqbal
 
 Office: 2212
