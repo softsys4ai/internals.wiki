@@ -41,6 +41,18 @@ Mobile phone: +1(803)-381-1581
 
 Office: Room 2212, Storey Innovation Center
 
+
+### Ying Meng
+
+Web: https://meng2010.github.io/
+
+Email: ymeng@email.sc.edu
+
+Github account: meng2010
+
+Office: Room 1211, Storey Innovation Center
+
+
 ## Tools and misc
 
 ### Web pages and CV
