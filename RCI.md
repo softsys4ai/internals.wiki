@@ -74,6 +74,16 @@ yourExecutableScript.bash <argument1> ... <argumentN>
 * `scancel <JobID> # cancel a job by its ID`
 For more detailed information of the usage, please refer to [the introduction of Slurm usage (U of SC Research Computing Center)](https://usc-rc.com/using-slurm/) and [the summary of slurm commands (slurm website)](https://slurm.schedmd.com/pdfs/summary.pdf)
 
+# ``Globus`` for transferring data at high speeds
+Research Computing is providing a new tool, Globus, to assist you in transferring data at very high speeds to storage endpoints. The Globus transfer tool will allow you to use a much faster parallel transfer method to move data to and from resources like Hyperion and external universities.  Other internal archive and general-purpose storage endpoints will be available in the future. For most users, a VPN connection is not required. The basic instructions are shown below. Any further questions please contact the RCI center at ``rc@sc.edu``.
+ 
+One caveat: AT&T broadband customers need to connect to Hyperion using globus via VPN.
+
+* Create a globus account here: https://www.globusid.org/create
+* Download the globus transfer tool here: https://www.globus.org/globus-connect-personal
+* Once you log into the globus web portal, simply search for uofsc#Hyperion in the collection field of the file manager, you will be required to log in with your Hyperion account and approve a DUO push. In the other blank pane, search for the name of your personal endpoint. Browse to the desired locations in the path field and begin transferring by selecting a file or folder and clicking start in the Hyperion pane. The transfer job will be submitted and will run in the background. You will receive an email to your associated globus email address when the transfer is complete. Note that you DO NOT need to be connected to the VPN to log into globus or transfer files.
+
+
 ## Info
 * https://usc-rc.com/connecting-to-rci-systems/
 * https://usc-rc.github.io/
