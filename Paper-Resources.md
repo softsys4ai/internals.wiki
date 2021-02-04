@@ -62,7 +62,6 @@ Here are some good examples:
 * https://roeiherz.github.io/AG2Video/
 * http://taskonomy.stanford.edu/
 
-
 ## Response letter (for journal revisions)
 * [Template](https://fzenke.net/index.php/goodies/latex-rebuttal/)
 
@@ -70,6 +69,10 @@ Here are some good examples:
 * http://matt.might.net/articles/peer-review-rebuttals/
 * https://cs.stanford.edu/~merrie/merrie_rebuttal_tips.pdf
 * http://www.pl-enthusiast.net/2014/09/17/advice-writing-author-response/
+
+## Tips (paper writing and polishing)
+* https://github.com/lintool/guide/blob/master/writing-pet-peeves.md#polish
+
 
 ## Homepage
 All Ph.D. students should have a nice homepage, here are some useful templates:
