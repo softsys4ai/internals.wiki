@@ -33,12 +33,13 @@ Please read the following book:
 * The Elements of Style
 * Dreyer’s English: An Utterly Correct Guide to Clarity and Style
 
-## Math writing
+## Writing tips (read these!!)
 Make sure you are aware of the current utilities I keep [here](https://github.com/pooyanjamshidi/texfiles).
 * https://math.mit.edu/~poonen/papers/writing.pdf
 * https://faculty.math.illinois.edu/~west/grammar.html
 * Citing software: https://www.ctan.org/tex-archive/macros/latex/contrib/biblatex-contrib/biblatex-software
 * https://kconrad.math.uconn.edu/blurbs/proofs/writingtips.pdf
+* http://www.covingtoninnovations.com/mc/WriteThinkLearn.pdf
 
 ## Other tools
 
