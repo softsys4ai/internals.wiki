@@ -40,7 +40,6 @@ Make sure you are aware of the current utilities I keep [here](https://github.co
 * Citing software: https://www.ctan.org/tex-archive/macros/latex/contrib/biblatex-contrib/biblatex-software
 * https://kconrad.math.uconn.edu/blurbs/proofs/writingtips.pdf
 * http://www.covingtoninnovations.com/mc/WriteThinkLearn.pdf
-* https://dritchie.github.io/2017/10/12/three-phase-paper-writing.html
 
 ## Other tools
 
@@ -74,7 +73,7 @@ Here are some good examples:
 
 ## Tips (paper writing and polishing)
 * https://github.com/lintool/guide/blob/master/writing-pet-peeves.md#polish
-
+* https://dritchie.github.io/2017/10/12/three-phase-paper-writing.html
 
 ## Homepage
 All Ph.D. students should have a nice homepage, here are some useful templates:
