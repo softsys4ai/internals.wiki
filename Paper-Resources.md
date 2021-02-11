@@ -40,6 +40,7 @@ Make sure you are aware of the current utilities I keep [here](https://github.co
 * Citing software: https://www.ctan.org/tex-archive/macros/latex/contrib/biblatex-contrib/biblatex-software
 * https://kconrad.math.uconn.edu/blurbs/proofs/writingtips.pdf
 * http://www.covingtoninnovations.com/mc/WriteThinkLearn.pdf
+* https://dritchie.github.io/2017/10/12/three-phase-paper-writing.html
 
 ## Other tools
 
