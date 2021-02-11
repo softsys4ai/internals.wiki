@@ -5,3 +5,7 @@
 
 # [Pytorch Lightening](https://www.pytorchlightning.ai/)
 1. [Training a classification model on MNIST with PyTorch](https://www.youtube.com/watch?v=OMDn66kM9Qc&list=PLaMu-SDt_RB5NUm67hU2pdE75j6KaIOv2&ab_channel=PyTorchLightning) 
+
+# Books
+* https://mlstory.org/
+* https://www.deeplearningbook.org/
