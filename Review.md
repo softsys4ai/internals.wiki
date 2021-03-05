@@ -1,4 +1,32 @@
-Example 1 (OSDI)
+
+* Please always start the review with a paragraph saying something positive. This can almost always be something like "addresses an important problem/interesting topic".
+
+* Try to phrase things in a constructive or encouraging way. Rather than "the writing is poor", consider "the paper could be improved regarding clarity".  Instead of "the research questions need to be revised and clarified" consider "clearer research questions would strengthen the paper". Maybe it's a style thing, but I prefer to avoid full-frontal criticism and I avoid commanding what to change in the paper. It can also be a good idea to close a paragraph with criticism with a concrete suggestion of how the paper could be improved, e.g., "the paper could be much stronger by comparing the results with state of the art tools".
+
+* Avoid ever talking about “the authors”, instead talk about “the paper” or “the work” (this sometimes leads to awkward phrasing, but makes the criticism in reviews less personal). Never say “you”.
+
+* Maybe just personal style, but I strongly prefer a narrative to a list of positives and negatives. The narrative still always starts with a paragraph about positives, followed by a few negatives. Always start a review out by saying something positive, preferably a full paragraph. In some cases, it might be hard to find something positive, but it’s still possible to comment on the importance of the problem or how useful the paper could have been if X or that the paper is well-formatted.
+
+* I find it more effective to focus the review on a small number of important points of criticism that drive my evaluation, typically 2 or 3, which I then lay out in a paragraph each or so. These points are typically higher-level points aggregated from multiple specific issues in the paper, such as lack of validation. I prefer to then separate everything else in a list of minor comments. This is a personal style and is not prescriptive, but I find it helps to focus a review.
+
+* I tend to not point out typos; I feel this is not my job and distracts from a higher-level evaluation of the paper. I may give examples of a larger complaint though if the writing is pretty distracting.
+
+* I always prefer “It might be worth to do X” or “Consider X” over “Do X” or “You should do X”. Avoid condescending comments at all costs (“this is called self-contained...”). I don’t think the reviewer has the authority to command how to change a paper, but may state her/his opinion frankly and may make suggestions for improvement.
+
+* Regarding +/- summaries - those are required by some PC chairs, but not by others. This can help to get a quick overview of many reviews. I don’t particularly like them and write them always as a summary at the very end.
+
+* Use a spell checker also for reviews.
+
+* Important to know that the style of review is also different from community to community. For example, in systems or security communities (such as OSDI or USENIX Security), the experimental details are important, while in AI/ML community, the math and theoretical proofs are important and should be highlighted in the reviews.
+
+# Tips and Guidelines
+* [Writing reviews for systems conferences](https://people.inf.ethz.ch/troscoe/pubs/review-writing.pdf)
+* [The Task of the Referee](https://www.cs.utexas.edu/users/mckinley/notes/reviewing-smith.pdf)
+
+
+Here I share some examples of good reviews.
+
+* OSDI (Systems)
 
 ```
 OSDI '18 Paper #163 Reviews and Comments
@@ -464,3 +492,125 @@ DISCUSSION SUMMARY
 
 Reviewers continue to be concerned that CrashTester finds only the "easy" bugs in file systems and will not be able to find a large class of challenging bugs. The final version of the paper needs to clearly articulate the limitations of the approach in the introduction, and highlight the tradeoff between simplified testing and the complexity of the bugs that can be discovered. A more thorough discussion of the differences compared to ALICE and BOB is also needed.
 ```
+
+* ICSE 1
+```
+Paper 1
+
+
++ realworld problem and promising solution
++ clever encoding with existing techniques
++ reasonable evaluation
+- little details; no implementation; "believe me!"
+- strong but questionable claims about soundness without support
+
+The paper proposes a approach that synthesizes a repair using configuration languages and the shell in harmony. The approach is implemented by a tool that allow admins to fix configuration errors automatically based on their interactions with the OS shell of interest. The approach is evaluated in public Puppet manifests under 42 repair scenarios. The appropriateness of the ranking suggested by the tool is compared with human subject selection. Also, the scalability with respect to benchmark as well as update size is demonstrated.
+
+
+Configuration languages have become popular recently when new development paradigms such as DevOps gained attentions. Configuration languages are extensively used in delivery pipelines for different underlying platforms. As a result, error regarding configuration bugs become prevalent in such situations. In consequent, tools that offer automated repair for such bugs are very practical and relevant for avoiding configuration drifts. 
+
+The paper is well written and generally easy to follow. I liked the extensive number of real examples from configuration bugs, all the way down to the specification language, and repair examples. Although the approach does not support all types of updates in manifests, repairing resources are very important for fixing configuration bugs. 
+
+At the same time, the paper is vague in many critical places, which makes it difficult to assess confidently:
+
+The paper is fairly sparse on details of how the repair actually works. Instead it repeats multiple times what can be repaired. For example, Page 5 seemingly redundantly repeates a lengthy list of features, but does not explain how it works. Key parts of the approach such as optimizing update synthesis and ranking repairs are sketched at most and hardly clear enough to reproduce the approach (an implementation seems not to be available).
+
+The paper makes strong claims about soundness but is fairly vague on limitations and scope. It first claims to be sound for all command-line changes and in the next sentence contradicts this with saying that only resource changes are supported. Later is says that the user has to use standard commands only for certain tasks such as installing packages. It also needs to evaluate whether it ranks "correct" patches highly -- only to reiterate two paragraphs later that all patches are sound. Also it is unclear what exact subset of Puppet is supported (which has many nontrivial and nondeclarative corner cases as recent research on Puppet semantics has shown).
+
+The evaluation is also at most sketched. It reports numbers but there is essentially no information to understand the research process and data collection or even to reproduce the evaluation. The paper essentially asks "believe me, it works". 
+
+Further comments:
+
+The paper could be more explicit about the scope of configuration languages early on. This paper is about a subset of Puppet and it is not necessarily obvious that it would generalize. It might be worth reflecting this in the title.
+
+It was claimed in the paper that the developed tool is independent of Puppet, but it was not shown in the evaluation whether it can really work with manifests from other system configuration languages like Chef.
+
+Puppet is only partially declarative. See for example the mPuppet paper at ECOOP this year. It might be worth being more explicit what exact language features are supported. I assume classes and inheritance are at most partially supported?
+
+A typical concern in repair approaches is whether the resulting repairs are still readable and maintainable to human developers. This might be worth addressing earlier.
+
+The font size of many listings, including in-text listings is unreasonably small and makes the paper hard to read.
+
+Why is Delta-P (an imperative language) a good match for repair?
+
+The section on primitive resources is hard to follow. Does this refer to Puppet types or Delta-P? The text seems to claim that there are both 32 and 4 attributes? What is the "reduction" here?
+
+What exactly is the strongest postcondition here; for example when deleting and recreating a file?
+
+Threats to validity just repeats what was done but does not actually reflect on the threats to the validity of the study.
+
+It was not mentioned whether the tool supports situations where admin interact with the shell in multiple sessions or multiple admins interact with the shell to fix the configuration errors. How the issued shell commands in this situation can be intercepted and transfered into constraints. 
+
+In the evaluation, the scalability with respect to the modularity levels (number of user defined types) was not evaluated. Also, when the scalability with respect to the number of shell commands was shown, it was not mention how large was the manifest itself. I would expect to see the scalability where manifest size and update size increases both together, I think this is the most realistic scenario that might happen in practice.
+
+Please discuss how exceptional situation are handled: e.g., what if a variable is not declared as repairable, while it is needed to construct a repair?
+
+Is there any situation where previous repairs regarding similar manifest could be reused for constructing a new repair for the manifest of interest? This is aligned to transfer learning of repairs solutions for fixing similar configuration manifest bugs.
+
+Table 10, in the Total row, I think the number of resources and the number of scenarios should be changed to an average rather than sum of all benchmarks.
+
+Line numbers in the 3 bullet points in the middle of first column of Page 5 are incorrect.
+
+"48 of this writing"?
+```
+
+* ICSE 2
+```
+Paper 2
+
++ reasonably well conducted interview study
++ interesting peek into a different facet of static analysis tools and a different community
+- fairly superficial findings and superficial integration in state of the art
+- narrow scope
+- many biases
+- no validation
+
+
+The paper describes results from an interview study with 15 JavaScript developers about the use of ESLint, a simple static analysis tool that detects problem patterns in Javascript, in open-source projects. The study is conducted using Grounded Theory aiming at understanding why and how linters are used by developers in practice. The paper observes the main reasons for developers using the tool, investigates configuration strategies, and discusses some challenges. Based on the results, the paper suggests strategies for developers and tool developers and researchers to improve their use and development.
+ 
+
+The study focuses on a specific linter for JavaScript, a dynamic language that has been increasingly adopted over the past years, and could be used to inform both toolmakers and developers about needs and challenges around the use of static analysis tools in practice. The research methods used in the study are properly described and the interview study seemed to be well conducted. Extensive details are promised for an extended appendix but were not available for review and could thus not be considered for this review. The paper is generally well written and easy to follow. Several insights are quite interesting. Even if many results may seem quite obvious, there is merit in confirming prior beliefs with some evidence from an empirical study.
+
+At the same time, I'm disappointed. This paper may meet the minimum bar for publication, but the paper could have been much better: The scope is narrow, many results seem shallow but are explained verbosely, there are lots of biases in how the study was conducted, the integration with the state of the art in the field is superficial, and there is no form of validation.
+
+Specifics:
+
+Framing and scope: The paper studies a single tool (ESLint) in a single community. The state of the art of adopted "static analysis" tools in the Javascript community is far behind static analysis developed in the research community for Java and for other languages. While there are some parallels to tools like Findbugs, essentially all rules of broadly used Javascript linters are simple forms of local pattern matching which at most analyze the scope of variables, but usually without any data flow analysis. Of course there will be fewer false positives when one checks very obvious syntactic patterns instead of trying to proof deeper properties as absence of null-pointer exceptions or absence of race conditions. The paper almost entirely ignores the impressive advances of Javascript analyses in recent years. These differences are only mentioned superficially in the paper. The paper could be much stronger by pointing out the different nature and then comparing how this different nature of analysis tools leads to different tradeoffs. Ideally, it would have asked about these issues in the interviews (beyond the vague notion of "missing dynamic features"). In this context the claim "but in that case anyone can
+try to write a custom plugin to ESLint that can check for those specific things" is fairly ridiculous, as this is clearly not the tool to assure sophisticated information flow properties or similar. This would be a great opportunity to compare the results in the Javascript community with what we know about other static analysis tools in other communities and explore in more depth what might cause these differences. At least the paper could be much more explicit about studying only a single tool and the nature of that tool (e.g. the focus on ESLint is not mentioned until page 3; it is not mentioned in the abstract).
+
+Bias in study setup: The paper describes the selection of interviewees well. However, interviews were only conducted with active users of ESLint in popular projects. It might have been interesting also to see why developers might NOT use the tools or have stopped to use the tools. The reasons for using ESLint might be very different for small than for large projects and could have lead to different insights. The requirement of custom configuration will naturally lead to a different discussion of why people customize or not customize their configurations. These biases should at least be discussed explicitly.
+
+No validation: The paper reports no attempt at validating the results. There are many possible strategies, such as checking fit with interviewees (e.g., see Dagenais FSE'10 as a good example) or conducting a survey of a larger population (e.g., see Greiler ICSE'12 as an example). BTW: The paper also claims saturation after 8 interviews but actually reports a number of findings that are purely based on later interviews, making such claims seem fishy. The paper would be stronger if it attempted at least a minimal validation of its results.
+
+Research method: The paper does not justify why grounded theory is the appropriate research method to answer the research question and why it is the only one. There were many opportunity where the paper could have been strengthened with additional simple forms of data collection, such as identifying how many Javascript projects on Github use ESLint or other tools to establish how frequently linters are used generally. Several findings could have easily been validated by mining repositories or other forms of data collection, such as commonly used rules or that most developers prefer errors over warnings. In addition, grounded theory suggests to start with a clean slate and perform a literature survey later; it is not clear why this would be appropriate here when we already know so much about why and how and why not developers use various developer tools. In this context one could even ask whether an exploratory study is the right research method at all. The paper could be improved by at least justifying the used research method.
+
+Shallow findings reported verbosely: The paper reports many findings, but many seem quite obvious. For example, that developers use ESLint to find errors is not surprising; the fact that it is the key purpose might be. The reporting of the findings feels really verbose with low information density. Long quotes and multiple paragraphs are used to make obvious points (e.g., over half a page to support "developers use ESLint to prevent errors"). The implications section seems to largely just repeat the previous findings in a slightly differently grouped way. It might be worth to streamline the text to make space for additional discussions of context and validation.
+
+Related work: Differences to some other insights about static analyses are discussed sometimes throughout the paper, but a more focused and in-depth discussion would make this a stronger paper. For example, we know from Ebay (Jaspan OOPSLA Comp. 2007) the importance of customization to reduce false positives (which aligns well with the findings of this paper); we know from Google the importance of integration into the process (Tricorder paper ICSE'15); we know from Coverity about mechanisms to encourage people to use these tools (Bessey, Comm. ACM, 53.2, 2010). At the same time, there are much more substantial static analysis tools for Javascript (e.g., Livshits spent half his life on this but generally there is work on information flow analysis and type analysis; there are even formal semantics such as KJS that allow one to derive model checkers and symbolic execution engines); they may not all be accessible or scalable enough to be used in practice, but it would be worth discussing them as well. Only 2 such paper are cited and only in passing in the introduction.
+
+
+Other hints for improvement:
+
+I'd strongly suggest to remove Table 1 or at least talk to your institutional review board or the participants. The table will likely deanonymize most participants.
+
+"Automatic static analysis tools, which for dynamic languages are also commonly referred to as linters," -- In a research context I would be careful to equate static analysis with linters without quantification. While technically correct, most researchers will associate static analysis with data-flow or information-flow analysis. The later claims around code smell detection are similarly misleading. 
+
+I'd suggest to explain in Sec 2 what ESLint does and how. Give an example of a rule.
+
+Would you expect different results for different Javascript linters? (Differences to Findbugs or even sound static analysis tools are to be expected due to their different nature)
+
+It is no wonder that participants state that linters are great for finding errors or augmenting test suites. But that can easily be attributed to a bias in sampling; after all only active users of the tool were interviewed.
+
+Aren't there any users that do NOT configure linters? (the question in part B seems fairly narrow). Again this is likely caused by a sampling bias and the specific mechanisms in ESLint that may hardly transfer to other static analysis tools.
+
+What exactly is the theory here?
+
+The entire discussion of dynamic features is vague and confusing. What is considered a dynamic feature? A number of issues are seemingly more type checking issues?
+
+"The sample size is not large and it thus may not represent all OSS development." -- I would argue that this is even highly unlikely due to sampling bias induced by the selection criteria.
+
+The study focus on a small subset of static analysis tools (linters) and the need for the study on linters is not well motivated. The research questions are reasonable for an exploratory study but are not broad enough, which potentially reduces the impact of the study.  For example, it is not new that developers use analysis tools to prevent error, augment test suites, and to reduce time with code review. Why is this study needed? What important characteristics linters have that other static analysis tools studied before do not have? Why should developers, toolmakers, or researchers focus specifically on linters? Trying to answer these questions earlier on in the text would make the paper stronger.
+ 
+Overall, the implications discussed in Sec .V are either not novel and have been discussed before in related work mentioned in the text [1, 3, 11] or are not clearly connected with the results discussed in Sec IV. For example, the implications below are too speculative or too vague, making it really hard for a reader to really know what and how something could be done. That is, the implications are little actionable.
+```
+
