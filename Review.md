@@ -1,4 +1,4 @@
-
+# Some important tips regarding how to write your reviews
 * Please always start the review with a paragraph saying something positive. This can almost always be something like "addresses an important problem/interesting topic".
 
 * Try to phrase things in a constructive or encouraging way. Rather than "the writing is poor", consider "the paper could be improved regarding clarity".  Instead of "the research questions need to be revised and clarified" consider "clearer research questions would strengthen the paper". Maybe it's a style thing, but I prefer to avoid full-frontal criticism and I avoid commanding what to change in the paper. It can also be a good idea to close a paragraph with criticism with a concrete suggestion of how the paper could be improved, e.g., "the paper could be much stronger by comparing the results with state of the art tools".
@@ -19,10 +19,12 @@
 
 * Important to know that the style of review is also different from community to community. For example, in systems or security communities (such as OSDI or USENIX Security), the experimental details are important, while in AI/ML community, the math and theoretical proofs are important and should be highlighted in the reviews.
 
-# Tips and Guidelines
+# Guidelines
 * [Writing reviews for systems conferences](https://people.inf.ethz.ch/troscoe/pubs/review-writing.pdf)
 * [The Task of the Referee](https://www.cs.utexas.edu/users/mckinley/notes/reviewing-smith.pdf)
 
+
+# Examples of a good review
 
 Here I share some examples of good reviews.
 
