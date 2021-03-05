@@ -1,4 +1,4 @@
-# Some important tips regarding how to write your reviews
+# Some important tips
 * Please always start the review with a paragraph saying something positive. This can almost always be something like "addresses an important problem/interesting topic".
 
 * Try to phrase things in a constructive or encouraging way. Rather than "the writing is poor", consider "the paper could be improved regarding clarity".  Instead of "the research questions need to be revised and clarified" consider "clearer research questions would strengthen the paper". Maybe it's a style thing, but I prefer to avoid full-frontal criticism and I avoid commanding what to change in the paper. It can also be a good idea to close a paragraph with criticism with a concrete suggestion of how the paper could be improved, e.g., "the paper could be much stronger by comparing the results with state of the art tools".
@@ -616,3 +616,137 @@ The study focus on a small subset of static analysis tools (linters) and the nee
 Overall, the implications discussed in Sec .V are either not novel and have been discussed before in related work mentioned in the text [1, 3, 11] or are not clearly connected with the results discussed in Sec IV. For example, the implications below are too speculative or too vague, making it really hard for a reader to really know what and how something could be done. That is, the implications are little actionable.
 ```
 
+* ICSE 3
+
+```
+Paper 3
+
++ study on iOS apps, less researched field
++ study at scale
++ several interesting automated techniques combined with massive manual effort
+- speculations and overclaims throughout (e.g., about developer intentions)
+- small phenomenon studied affecting <0.02% of apps
+- results actually based on data rather shallow
+- vagueness in research method
+
+
+The paper reports on a study conducted to explore what obfuscation techniques are used in iOS apps. To that end, the paper downloaded a corpus of free apps and applied a heuristic to identify obfuscation by symbol renaming in those apps. The identified apps were manually and semiautomatically analyzed for traces of four different obfuscation strategies. The resulting statistics are reported and analyzed with regards to different criteria, including the use of libraries and the category in which the app was published. The paper draws a number of conclusions from this dataset.
+
+The paper addresses an important problem and does so on a much less studied dataset of iOS. The study was performed at scale and with impressive manual effort. The use of NLP techniques as heuristics is clever. The other detection mechanisms and heuristics also seem fairly well tailored. The paper was generally interesting to read.
+
+Unfortunately, the paper has several issues: It is full of overclaims and speculation, many of the results seem shallow, and there is insufficient information to assess reliability. Especially the overclaims and speculation should not be published in the current form.
+
+While the paper is fairly explicit about its data gathering methods, it draws many conclusions that seem poorly justified by the data. Specifically, the paper often speculates about developer intentions without any form of validation. For example "we learned various factors motivating mobile developers to obfuscate their products" seems implausible given the used research method. Also all claims about "employing obfuscation for protecting mobile software are often inappropriate" would require understanding intentions and seem invalid given the data. Many findings including A3, B2, B4 and C1 seem largely speculative. In general, the many overclaims need to be removed before the paper can be published. Also the paper would be much stronger if it would reach out to developers of obfuscated apps or perform any other forms of crossvalidation to validate some of the findings. 
+
+Additionally, the paper seems to study a relatively small phenomenon. Out of 1.1 million analyzed apps only 195 were actively obfuscated, that's 0.02%. Only relative numbers are provided, but I assume that even in the finance category far fewer than 1% of apps are obfuscated. Are we really studying a relevant phenomenon here? How well do the observations generalize? Are the distributions in Fig 5 reliable on such small samples?  It might be worth to address such questions explicitly.
+
+The paper proposes an exploratory research method, but then only studies 4 specific kinds of obfuscation techniques. The method to identify those 4 techniques (and no others) is described only vaguely. Why is it relevant which techniques are supported by multiple tools or service providers? It is unclear whether an independent researcher would identify the same 4 techniques with the described research process. Later the paper often discusses results as if developers would manually apply obfuscation strategies, rather than just applying tools; in such case looking at the capabilities of tools seems even less obvious. The paper could be stronger by either reducing all claims to these four obfuscation techniques or by describing a research process more clearly that would result in those four methods. The paper is similarly vague with research methods in other places leading to doubts about reproducibility; for example, it does not describe how the 6600 apps identified by the heuristic were reduced to 601 intentionally obfuscated ones.
+
+The insights that are actually based on data seem rather shallow. For example, it does not seem particularly surprising that finance apps are more likely to be obfuscated than books or sports apps. Statements like "It may be worthwhile for obfuscation service providers to take the demands of these developers into special consideration if they aim to further popularize their techniques." seem naive -- it would be surprising if the vendors were not already aware of their market.
+
+In threats to validity key limitations of the study (not actually talked to developers, speculation, no crossvalidation) that limits many claims in the paper are not discussed.
+
+
+Other suggestions:
+
+The writing makes excessive use of unnecessary and unsupported superlatives ("huge underground community", "important research questions", "extremely difficult", "elaborate protocols", ...) and is fairly dismissive of any research related to Android apps. A more neutral tone might be appropriate.
+
+Why is library detection a "unique" challenge on iOS? How is this different in other software, including Android where it was repeatedly studied.
+
+It might be worth to apply some of the obfuscation tools to unobfuscated apps to understand how standard tools work. This could avoid much of the speculation in the paper and inform a number of judgements.
+
+Finding A1 does not in fact describe a factor with "potential impact" on developer decisions.
+
+Can the results in Fig 5 be biased by manual selection?
+
+Fig 5: "actively and passively obfuscated" -- why does it matter that passive and active obfuscation are used together? Is really "and" meant here?
+
+Many numbers are given to two decimal points of accuracy which seems not very meaningful for percentages when based on less than 200 observations.
+
+How is the degree of obfuscation ("heavy") measured? Just the number of techniques combined independent of whether they are applied on few or many parts of the code?
+
+"We have reason to believe" -- please provide the reason.
+
+None of the statements about the "publisher review process" seem validated in any form.
+
+Was the detected abuse in the library reported? This case is actually not a benign case and should likely be excluded from the paper, since the paper's goal is to study obfuscation of benign cases.
+
+"we first present an overview on the obfuscation patterns extracted from the samples" -- this is confusing. Weren't the patterns predefined before performing the study instead of explored from the corpus?
+
+"Interestingly, all 5 third-party libraries that do not scramble their symbols" -- it is really surprising to read claims based on false positives. This seems meaningless, given that there are 1.1 million other apps in the corpus that also do not scramble their symbols.
+
+"a large portion of mobile developers may rely on automated tools to obfuscate their code." -- was there any assumption otherwise going in?
+
+"The popularity of obfuscation method families decreases as the implementation and performance cost grows." -- this seems not particularly deep given that only 4 obfuscation methods were studied. The entire section B2 seems to be based largely on speculation.
+
+The cost of obfuscation methods is explained but only vaguely. It is not clear what overheads are to be expected in practice. The paper would stronger by providing concrete examples and insights from specific obfuscation tools.
+
+Finding C1 assumes that obfuscation was done with very specific goals in mind -- which are not necessarily obvious. The paper makes judgements about "appropriate" obfuscation with "comprehensive" protection without knowing the developers intention (which is especially surprising in a study with an exploratory nature).
+
+"Our investigation suggests a strong correlation between mobile developer attitudes towards..." -- No, attitudes have never been assessed.
+
+"also seems to be affected by the mandatory distributor reviews" -- speculation
+
+"developers are deeply concerned by the implementation and performance cost of obfuscation techniques" -- speculation
+
+"It can be alleviated by investing more manpower..." -- but wasn't and the study is not transparent enough that other could perform this. In such cases it is better to just state the threat and why it is acceptable in the context of the study design.
+```
+
+* ICSE 4
+```
+Paper 4
+
++ interesting problem, plausible solution
+- seems incremental
+- evaluation purely on technical artifact (small programs) despite motivation in terms of usefulnes for a number of scenarios
+- very technical writing, not very accessible, not self-contained; implementation not available
+ 
+Summary
+-------------
+ 
+When a program is patched with bug fixes, regression testing is often used to ensure the quality of patches. However, generating test cases to execute in regression testing remains challenging because not all test cases are able to expose the differences between an old and new version of a program. This paper presents a new technique to generate test cases that can effectively reveal differences between two program versions. The new technique combines dynamic symbolic execution and shared execution. Dynamic symbolic execution is used for collecting constraints and generating test cases, while shared execution is applied to speed up dynamic symbolic execution and reduce memory usage. Regarding differences between two program versions, this work considers both control differences and data differences. In addition to generating new test cases, it also uses control and data differences to classify patches. The approach is evaluated by two case studies: SIR benchmark and CoREBench. CoREBench is used to evaluate the ability of exposing control and data differences, and SIR benchmark is used to evaluate the usefulness of patch classification.
+ 
+Evaluation
+--------------
+ 
+This paper addresses an interesting problem in practice. I can imagine that revealing the control and data differences between two program versions is useful for regression testing, although some evidences showing how severe the problem is in practice would make the motivation of this paper stronger. The idea of combining shared execution and dynamic symbolic execution is novel and seems to be promising. If the tool is open-source, it would be a useful foundation for future research in this direction.
+ 
+However, this paper has a few non-trivial drawbacks.
+ 
+First, the conceptual contributions are unclear and incremental when compared with shadow symbolic execution ([16]). This paper claims two improvements over shadow symbolic execution: (1) the idea of unifying and splitting executions, and (2) exploiting data divergence. Regarding improvement (1), the novelty is buried deeply in the description. The execution model (section 2) is described in a way that insight is difficult to find. For instance, the design decisions of mode switching (Figure 1) is missing, and thus it is difficult to judge how novel this idea is when compared to other shared execution techniques. Moreover, the discussion of optimistic merge points is superficial. The goal of finding optimistic merge points is to speed up execution, but how effective they are remains unknown. In other word, it is not clear what guarantees those optimistic merge points could give. Regarding improvement (2), although the paper claims that exploiting data divergence is new, the motivation of studying data divergence is missing. The paper starts with a claim that observing both control and data divergence is imperative, but without any citations or examples to support this claim. Later in the evaluation, the discussion of data divergence is unfortunately superficial and even vague. So overall it is hard to judge how good or effective the idea of studying data divergence is.
+ 
+Second, little knowledge can be learned from the implementation of USE. In its current form, it looks like the tool is implemented by modifying the STORE instruction, which sounds trivial. Since the tool is not open-source, researchers would have a hard time reproducing the idea of USE based on this short description, and thus limit the impact of this work.
+
+Third, the evaluation of USE is very limited. Regarding RQ1, the goal of unifying and splitting execution is to speed up the process and reduce memory usage, but neither of these metrics is measured. Furthermore, I doubt that comparing USE with KLEE is useful (Table 2). Shadow symbolic execution would be a more reasonable target to compare if the paper wants to show the effectiveness of pruning paths. At a minimum, a dynamic symbolic execution technique should be used for comparison. Otherwise, it is not convincing from the data that unifying and splitting execution is effective in this context. Regarding RQ2, I’m not sure how to interpret the results (Table 3). Similar to RQ1, without a fair comparison with shadow symbolic execution, the data is less useful. Moreover, the shadow symbolic execution paper uses the same benchmark, but it reports more rows than this paper. I would like to see a justification for this difference. Besides, there is one data point that looks suspicious but I couldn’t find any explanation. In Table 3 row ID 11, data divergences with control divergences is 194 but control divergences itself is only 33. From the description, it looks like the former should be a subset of the latter. Finally, regarding RQ3, I am not convinced by the way this paper evaluates the patch classification. The case studies were conducted by the authors of this paper, so the results could be biased. It would be less subjective if the paper could show more concrete details and analysis of the case studies or invite other developers to evaluate the usefulness.
+ 
+Fourth, this paper is not self-contained. There are a few important concepts that are used throughout this paper but I could not see the definitions or description. For example, this paper starts with a discussion of behavior divergence, but behavior is not explained in this paper. Moreover, “change()” annotation and shadow expressions play central role in this paper, but neither of them is explained in detail and thus hinder understanding of this paper. All of these concepts are explained clearly in the shadow execution paper.
+
+Fifth, all research questions of the evaluation are inward looking, focusing on technical measures of the approach. The paper would be stronger in performing some evaluation in the context of solving a real problem, e.g., establishing that the tool is useful for practitioners facing a certain class of problems. The word "useful" is used throughout the evaluation, but only handwaived.
+ 
+Finally, clarity is a big concern of accepting this paper. The following are a few examples where detailed descriptions would be useful:
+ 
+-   	Section 2.1 and afterward, what does it mean to find a bug? What is considered a bug in this context?
+-   	First paragraph of section 2.2, the paper mentions function pointers, but what programming languages are we talking about?
+-   	Figure 1 is very difficult to parse, especially the annotations on edges. For example, what does “(O1>)N1” mean?
+-   	This paper often shows a figure/algorithm/table, and then repeat the same information in the text. It would be much more useful if the text could reveal more insight than just repeating.
+-   	In Line 13 of Algorithm 1, it looks like exitRE is a set, but in Line 344, it looks like exitRE is an array. It would be less confusing if the paper could use consistent notations.
+-   	The term “exit node”, “end node” and “return node” are used throughout the paper, but they are not defined and thus it is not clear how to distinguish them.
+-   	The example in the end of section 2 is confusing. For example, what does “path 1 combining with path 2” mean? Moreover, Algorithm 2 shows that all edges start from start_new node, but n_1 is included in the example.
+-   	The ID column of Table 2 is confusing without explanation, but the description of ID column appears completely after the discussion of Table 2.
+-   	There is a nontrivial amount of typos and grammar mistakes throughout this paper, for example, “no dada” in Line 851 and “How doxes” in citation [32].
+-   	Coverage of related work seems inadequate. For example, citations are missing in the first paragraph of introduction to support the claim that new patches are problematic in practice. Moreover, I’m surprised that this paper does not cite any dynamic symbolic execution papers even though it is the core of the approach. 
+
+Further hints for improvement:
+
+There are many different forms of multi-execution that seem relevant here (admittedly often not used for test generation but for detecting divergences at runtime). A deeper discussion would be appreciated. Citations of 8 and 15 in related work seem fairly out of context. 8 (like several other papers in this line of work) explores a single exection by sharing internals; many multi-execution techniques exist that compare two executions without sharing as well.
+
+Please check all references for completeness and accuracy. Their formatting seems rather of poor quality.
+
+The evaluation provides very little evidence to justify the claim "helpful".
+
+4.4.2: Description fairly hard to follow. Patches are implicit in the test suite? Is there any form of ground truth? What can we learn from the examples and numbers?
+
+Consider reducing the number of abbreviations to make the paper more readable. Similarly, text not sprinkled with variable names is usually much more accessible.
+
+Consider writing the paper in a more top-down fashion, movating and outlining the overall design before diving into technical details. The current version provides only a very brief and vague overview and then forces the reader to infer the overall story from technical algorithm details. Also substructure would help.
+```
