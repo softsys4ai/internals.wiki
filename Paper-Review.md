@@ -556,7 +556,7 @@ Line numbers in the 3 bullet points in the middle of first column of Page 5 are 
 "48 of this writing"?
 ```
 
-* ICSE 2
+## ICSE (Software Engineering)
 ```
 Paper 2
 
