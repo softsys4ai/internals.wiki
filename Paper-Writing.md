@@ -80,3 +80,6 @@ Here are some good examples:
 ## Homepage
 All Ph.D. students should have a nice homepage, here are some useful templates:
 * https://github.com/alshedivat/al-folio
+
+## Grammar Checking
+* Integration with Grammarly: https://github.com/robindijkhof/overleaf-textarea
