@@ -33,3 +33,7 @@ Here is a list of conferences that we typically submit:
 18. ICML (early February)
 19. ICLR (Late September)
 20. AAAI (Late August)
+
+### Causality
+- [Journal of Causal Inference](https://www.degruyter.com/journal/key/JCI/html)
+
