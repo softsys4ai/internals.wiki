@@ -7,4 +7,4 @@ Credential:
 * Username: cancergeneticslab
 * Password: allons-y
 
-If you can not use the VPN to enter the campus network, I (Jianhai, suj@email.sc.edu) can help set up a reverse SSH proxy tunnel. But I will need you provide the public IP/domain, username and password of your local computer.
+If you can not use the VPN to enter the campus network, We can help set up a reverse SSH proxy tunnel. But it will need you provide the public IP/domain, username and password of your local computer. Let me (Jianhai, suj@email.sc.edu) know if you need any help. 
