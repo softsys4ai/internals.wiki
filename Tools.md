@@ -10,4 +10,7 @@
 * [Graph Visualization](https://graphviz.org/)
 * [BayesNet visualization](https://github.com/jluttine/tikz-bayesnet)
 * [Graphical model visualization](https://stackoverflow.com/questions/3461931/software-to-draw-graphical-models-in-plate-notation/16334517#16334517)
+* [ml visuals](https://github.com/dair-ai/ml-visuals)
+* [ml visuals](https://projector.tensorflow.org/)
+
 
