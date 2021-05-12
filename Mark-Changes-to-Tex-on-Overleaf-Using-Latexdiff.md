@@ -1,4 +1,4 @@
-If you are asked to submit a revised version of a paper with marked changed. [Latexdiff](https://ctan.org/pkg/latexdiff?lang=en#:~:text=Latexdiff%20is%20a%20Perl%20script,X%20packages%20such%20as%20color.) is a great choice.
+If you are asked to submit a revised version of a paper with marked changes. [Latexdiff](https://ctan.org/pkg/latexdiff?lang=en#:~:text=Latexdiff%20is%20a%20Perl%20script,X%20packages%20such%20as%20color.) is a great choice.
 
 Here is a workable scenario to mark the changes using overleaf and latexdiff.
 
