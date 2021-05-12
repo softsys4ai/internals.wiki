@@ -1,6 +1,6 @@
 If you are asked to submit a revised version of a paper with marked changes. [Latexdiff](https://ctan.org/pkg/latexdiff?lang=en#:~:text=Latexdiff%20is%20a%20Perl%20script,X%20packages%20such%20as%20color.) is a great choice.
 
-Here is a workable scenario to mark the changes using overleaf and latexdiff.
+Here is a workable scenario to generate a PDF with changes being marked using Overleaf and latexdiff.
 
 # 1. Backup the original version
 Backup the version before you making any changes (say, `study_draft.tex`).
@@ -9,7 +9,7 @@ Backup the version before you making any changes (say, `study_draft.tex`).
 Make whatever changes (say, in the `study.tex`).
 
 # 3. Generate the diff file
-When you get a revision, you can generate a diff tex file via either of the following steps.
+When you get a revision, you can generate a diff tex file via either of the following scenarios.
 
 ## 3.1 Online latexdiff
 1. Open this [link](https://3142.nl/latex-diff/) in your browser.
