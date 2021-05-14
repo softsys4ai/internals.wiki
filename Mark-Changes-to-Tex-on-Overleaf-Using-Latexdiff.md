@@ -28,7 +28,7 @@ latexdiff <path_to_the_draft>/study_draft.tex <path_to_the_revision>/study.tex >
 
 # 4. Generate a PDF with marks
 ## 4.1 Preamble for latexdiff
-**!!Important!!** Copy and paste the following scripts in the preamble of your `main.tex` to fix the `"Undefined control sequence."` errors when trying to generate a PDF.
+**!!Important!!** Copy and paste the following scripts in the preamble of your `main.tex` to avoid the `"Undefined control sequence."` errors when trying to generate a PDF.
 
 ```latex
 %DIF PREAMBLE EXTENSION ADDED BY LATEXDIFF
