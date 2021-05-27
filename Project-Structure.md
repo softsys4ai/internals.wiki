@@ -7,3 +7,4 @@ Some tools/practices that I found useful to build a reproducible workflow for ou
 * **Version control for ML** (like github for ML): [DVC](https://dvc.org/)
 * **Managing ML models**: [ModelDB](https://mitdbg.github.io/modeldb/)
 * Please use an appropriate **name** for each GitHub repo associated with your projects: `follow-the-rule`, `may_be_this_is_also_ok`, `But_Never_Use_This`, `HaveSeenThese`, `orThisAndThat`.
+* Project [documentation](https://github.com/elixir-nx/livebook)
