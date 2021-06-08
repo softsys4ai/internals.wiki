@@ -10,8 +10,8 @@
 
 # To check which GPU's are currently in use
 > `nvidia-smi`
-Check the memory-Usage. As you can see in the below example GPU-0 is currently in use.
-![GPU-Usage](https://drive.google.com/file/d/1Zk9sV_5l_8CRQvFXt4yA8V6FmyZLBzEi/view?usp=sharing)
+* Check the memory-Usage.
+
 
 # Data Transfer
 Inside /nfs/general/ in the GPU server, there is a folder under your username. This folder can be used to automatically transfer your files between the GPU workstation and the data-archiving server, which can be accessed through a web portal (https://pjamshid-nas.us6.quickconnect.to/).
