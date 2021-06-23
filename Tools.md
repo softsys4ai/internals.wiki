@@ -14,3 +14,6 @@
 * [ml visuals](https://projector.tensorflow.org/)
 * [Integration of Grammarly with Overleaf](https://github.com/robindijkhof/overleaf-textarea)
 * [A Free Online Diagram Tool Allowing Co-editing](draw.io)
+* [Free Mind: a Free Offline Mind Mapping Tool](http://freemind.sourceforge.net/wiki/index.php/Main_Page)
+* [Mind Meister: an Online Mind Mapping Tool](https://www.mindmeister.com/)
+* [Sketchboard: an Online Mind Mapping Tool](https://sketchboard.io/)
