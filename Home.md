@@ -52,6 +52,17 @@ Github account: meng2010
 
 Office: Room 1211, Storey Innovation Center
 
+### Md Abir Hossen
+email: mhossen@email.sc.edu 
+
+github: abirhossen786
+
+Web: https://cse.sc.edu/~mhossen/
+
+Office: 2212
+
+Emergency Phone Number: +1 (605)-891-5018
+
 
 ## Tools and misc
 
