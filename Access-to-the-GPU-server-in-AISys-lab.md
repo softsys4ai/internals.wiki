@@ -8,10 +8,12 @@
 * Step 3: Switch to your user account in the GPU server 
    > `su - <your username>`
 
-# To check which GPU's are currently in use
+# To check which GPUs are currently used
 > `nvidia-smi`
 * Check the memory-Usage.
 
+# To reserve GPUs resources
+Please update the Google sheet, [Resource_Reservation_on_GPU_Server](https://docs.google.com/spreadsheets/d/1Hf3_9NI1RZkJTQ0SLZ0nRWAN7qsdBhjKU5mAvP-jiic/edit#gid=0), and send a message in the slack channel, gpu-reservation, if your reservation will be more than one week or will take over all GPUs.
 
 # Data Transfer
 Inside /nfs/general/ in the GPU server, there is a folder under your username. This folder can be used to automatically transfer your files between the GPU workstation and the data-archiving server, which can be accessed through a web portal (https://pjamshid-nas.us6.quickconnect.to/).
