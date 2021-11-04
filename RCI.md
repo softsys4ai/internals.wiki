@@ -1,5 +1,5 @@
 # Apply for an account
-Fill the application form in the [link](https://sc.edu/about/offices_and_divisions/division_of_information_technology/rci/account_request/index.php) to request an account.
+Fill the application form in the [link](https://www.sc.edu/about/offices_and_divisions/division_of_information_technology/rc/account_request/index.php) to request an account.
 
 # Create an environment for experiments
 The research computing center provides a mechanism for users to create their own experimental environments by loading modules that have been installed. You may ask the research computing center to install applications/tools for you, which are not available but needs to be installed systematically. Basic subcommands of the command **module** are listed below.
@@ -84,6 +84,6 @@ One caveat: AT&T broadband customers need to connect to Hyperion using globus vi
 * Once you log into the globus web portal, simply search for uofsc#Hyperion in the collection field of the file manager, you will be required to log in with your Hyperion account and approve a DUO push. In the other blank pane, search for the name of your personal endpoint. Browse to the desired locations in the path field and begin transferring by selecting a file or folder and clicking start in the Hyperion pane. The transfer job will be submitted and will run in the background. You will receive an email to your associated globus email address when the transfer is complete. Note that you DO NOT need to be connected to the VPN to log into globus or transfer files.
 
 
-## Info
-* https://usc-rc.com/connecting-to-rci-systems/
-* https://usc-rc.github.io/
+## Useful Links
+* [RCI website](https://usc-rc.github.io/)
+* [RCI UofSC site](https://www.sc.edu/about/offices_and_divisions/division_of_information_technology/rc/index.php)
