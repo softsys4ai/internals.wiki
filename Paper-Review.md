@@ -17,6 +17,8 @@
 
 * Use a spell checker also for reviews.
 
+* Please use unformatted text sinly as a '.txt' file
+
 * Important to know that the style of review is also different from community to community. For example, in systems or security communities (such as OSDI or USENIX Security), the experimental details are important, while in AI/ML community, the math and theoretical proofs are important and should be highlighted in the reviews.
 
 # Guidelines
