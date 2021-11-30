@@ -1,6 +1,6 @@
 # Some important tips
 
-* First and foremost, read the reviewing criteria and preferably categorize your comments based on the criteria.
+** First and foremost, read the reviewing criteria and preferably categorize your comments based on the criteria.
 
 * Please always start the review with a paragraph saying something positive. This can almost always be something like "addresses an important problem/interesting topic."
 
