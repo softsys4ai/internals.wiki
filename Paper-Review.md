@@ -1,25 +1,28 @@
 # Some important tips
-* Please always start the review with a paragraph saying something positive. This can almost always be something like "addresses an important problem/interesting topic".
 
-* Try to phrase things in a constructive or encouraging way. Rather than "the writing is poor", consider "the paper could be improved regarding clarity".  Instead of "the research questions need to be revised and clarified" consider "clearer research questions would strengthen the paper". Maybe it's a style thing, but I prefer to avoid full-frontal criticism and I avoid commanding what to change in the paper. It can also be a good idea to close a paragraph with criticism with a concrete suggestion of how the paper could be improved, e.g., "the paper could be much stronger by comparing the results with state of the art tools".
+* First and foremost, read the reviewing criteria and preferably categorize your comments based on the criteria.
 
-* Avoid ever talking about “the authors”, instead talk about “the paper” or “the work” (this sometimes leads to awkward phrasing, but makes the criticism in reviews less personal). Never say “you”.
+* Please always start the review with a paragraph saying something positive. This can almost always be something like "addresses an important problem/interesting topic."
 
-* Maybe just personal style, but I strongly prefer a narrative to a list of positives and negatives. The narrative still always starts with a paragraph about positives, followed by a few negatives. Always start a review out by saying something positive, preferably a full paragraph. In some cases, it might be hard to find something positive, but it’s still possible to comment on the importance of the problem or how useful the paper could have been if X or that the paper is well-formatted.
+* Try to phrase things constructively or encouragingly. For example, rather than "the writing is poor," consider "the paper could be improved regarding clarity."  Instead of "the research questions need to be revised and clarified," consider "clearer research questions would strengthen the paper." Maybe it's a style thing, but I prefer to avoid full-frontal criticism and avoid commanding what to change in the paper. It can also be good to close a paragraph with criticism with a concrete suggestion of how the paper could be improved, e.g., "the paper could be much stronger by comparing the results with state of the art tools."
 
-* I find it more effective to focus the review on a small number of important points of criticism that drive my evaluation, typically 2 or 3, which I then lay out in a paragraph each or so. These points are typically higher-level points aggregated from multiple specific issues in the paper, such as lack of validation. I prefer to then separate everything else in a list of minor comments. This is a personal style and is not prescriptive, but I find it helps to focus a review.
+* Avoid ever talking about "the authors" instead of talking about "the paper" or "the work" (this sometimes leads to awkward phrasing but makes the criticism in reviews less personal). Likewise, never say "you."
 
-* I tend to not point out typos; I feel this is not my job and distracts from a higher-level evaluation of the paper. I may give examples of a larger complaint though if the writing is pretty distracting.
+* Maybe just personal style, but I strongly prefer a narrative to a list of positives and negatives. The narrative still always starts with a paragraph about positives, followed by a few negatives. Always start a review out by saying something positive, preferably a full paragraph. In some cases, it might be hard to find something positive, but it's still possible to comment on the importance of the problem or how useful the paper could have been if X or that the paper is well-formatted.
 
-* I always prefer “It might be worth to do X” or “Consider X” over “Do X” or “You should do X”. Avoid condescending comments at all costs (“this is called self-contained...”). I don’t think the reviewer has the authority to command how to change a paper, but may state her/his opinion frankly and may make suggestions for improvement.
+* I find it more effective to focus the review on a few important points of criticism that drive my evaluation, typically 2 or 3, which I then lay out in a paragraph each or so. These points are generally higher-level points aggregated from multiple specific issues in the paper, such as lack of validation. I prefer then to separate everything else in a list of minor comments. This is a personal style and is not prescriptive, but I find it helps to focus on a review.
 
-* Regarding +/- summaries - those are required by some PC chairs, but not by others. This can help to get a quick overview of many reviews. I don’t particularly like them and write them always as a summary at the very end.
+* I tend not to point out typos; I feel this is not my job and distracts from a higher-level evaluation of the paper. I may give examples of a more prominent complaint, though, if the writing is pretty distracting.
+
+* I always prefer "It might be worth to do X" or "Consider X" over "Do X" or "You should do X." Avoid condescending comments at all costs ("this is called self-contained..."). I don't think the reviewer has the authority to command how to change a paper but may state their opinion frankly and make suggestions for improvement.
+
+* Regarding +/- summaries, some PC chairs require those, but not by others. This can help to get a quick overview of many reviews. I don't particularly like them and write them always as a summary at the very end.
 
 * Use a spell checker also for reviews.
 
-* Please use unformatted text sinly as a '.txt' file
+* Please use unformatted text, simply as a `.txt` file.
 
-* Important to know that the style of review is also different from community to community. For example, in systems or security communities (such as OSDI or USENIX Security), the experimental details are important, while in AI/ML community, the math and theoretical proofs are important and should be highlighted in the reviews.
+* Important to know that the style of review is also different from community to community. For example, the experimental details are important in systems or security communities (such as OSDI or USENIX Security). In contrast, in AI/ML community, the math and theoretical proofs are important and should be highlighted in the reviews.
 
 # Guidelines
 * [Writing reviews for systems conferences](https://people.inf.ethz.ch/troscoe/pubs/review-writing.pdf)
