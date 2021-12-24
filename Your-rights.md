@@ -1,0 +1,2 @@
+# Time off work
+Although the University does not explicitly specify compensated time off for graduate students, I give all graduate students, research assistants, and postdocs the right to take time off work for whatever reason (health, family, whatever), but I expect to know when you would like to take time off, and the period, so I do not bug you during that time :)
