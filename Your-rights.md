@@ -1,2 +1,5 @@
 # Time off work
 Although the University does not explicitly specify compensated time off for graduate students, I give all graduate students, research assistants, and postdocs the right to take time off work for whatever reason (health, family, whatever), but I expect to know when you would like to take time off, and the period, so I do not bug you during that time :)
+
+# Your success
+Ph.D. is not easy, and I do want to see you all become the most successful students who get whatever opportunity you wish for and all your dreams come true, and you know me, I do not compromise on quality, so you also should care about your very own interests, for me it is very frustrating when I see you do not care for your career and your success. So if this is the case, you should know that it is not compatible with my style at all; other advisors might be okay with it, but I am not; I want all students to graduate with me to become the most successful people in your field. 
