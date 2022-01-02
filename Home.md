@@ -1,7 +1,7 @@
 # Lab info
 M. Bert Storey Engineering And Innovation Center, room# 2212 & 1211
 
-# Group info
+# Group info (**New students and postdocs: Please write your contact info here.**)
 ### Pooyan Jamshidi
 
 web: https://pooyanjamshidi.github.io/
