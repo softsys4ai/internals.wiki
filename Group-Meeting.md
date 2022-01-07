@@ -8,5 +8,5 @@ During the meeting, we can share our recent research work and interesting findin
 In each meeting, one person (discussion leader) can take the lead to present for a majority time period, say 45 minutes; and the others will give a short talk (say 5 minutes). If others would like to have more time to discuss some interesting stuff, we can expand the meeting to the next hour. 
 
 ### Meeting time & location:
-Meeting location: online or in-person in a department meeting room (TBD). 
-Meeting time (tentative): 3 PM – 4 PM Friday
+* Meeting location: online or in-person in a department meeting room (TBD). 
+* Meeting time (tentative): 3 PM – 4 PM Friday
