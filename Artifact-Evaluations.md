@@ -1,0 +1,16 @@
+## Tips and Guidelines
+
+* [Tips for Authors PL/SE/Systems](https://blog.padhye.org/Artifact-Evaluation-Tips-for-Authors/)
+* [How Are Award-winning Systems Research Artifacts Prepared (Episode 1)](https://www.sigops.org/2021/how-are-award-winning-systems-research-artifacts-prepared-part-1/)
+* [How Are Award-winning Systems Research Artifacts Prepared (Episode 2](https://www.sigops.org/2021/how-are-award-winning-systems-research-artifacts-prepared-part-2/)
+* [Systems Research Artifacts](https://sysartifacts.github.io/)
+* [Systems and ML Research Artifacts](https://ctuning.org/ae/reviewing.html)
+* [ACM guideline](https://www.acm.org/publications/policies/artifact-review-badging)
+* [Reproducing 150 research papers: the problems and solutions](https://www.reddit.com/r/MachineLearning/comments/ioq8do/n_reproducing_150_research_papers_the_problems/)
+* [A good list](http://evaluate.inf.usi.ch/artifacts)
+* [Some Data](https://zenodo.org/record/4005773#.YehNBVjMI0Q)
+* [A good paper on artifact evaluation](https://arxiv.org/pdf/2011.01149.pdf)
+* [HPC](https://sc21.supercomputing.org/submit/reproducibility-initiative/ad-ae-appendix-process-badges/)
+* [Chameleon for artifact evaluation](https://www.chameleoncloud.org/blog/2021/11/22/using-chameleon-for-artifact-evaluation/)
+* [Reproducible Experiments for Useful Internet Systems](https://www.sigops.org/2021/reproducible-experiments-for-useful-internet-systems/)
+* [VERIFAS: A Practical Verifier for Artifact Systems](http://www.vldb.org/pvldb/vol11/p283-li.pdf)
