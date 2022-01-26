@@ -7,3 +7,4 @@
 * [Do vision transformers see like convolutional neural networks?](https://proceedings.neurips.cc/paper/2021/file/652cf38361a209088302ba2b8b7f51e0-Paper.pdf)
 * [Pretrained transformers as universal computation engines](https://arxiv.org/pdf/2103.05247.pdf?ref=hackernoon.com)
 * [Evaluation of neural architectures trained with square loss vs cross-entropy in classification tasks](https://arxiv.org/pdf/2006.07322.pdf)
+* [Model evaluation, model selection, and algorithm selection in machine learning](https://arxiv.org/pdf/1811.12808.pdf)
