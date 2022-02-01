@@ -7,6 +7,7 @@
 * [Pretrained transformers as universal computation engines](https://arxiv.org/pdf/2103.05247.pdf?ref=hackernoon.com)
 * [Evaluation of neural architectures trained with square loss vs cross-entropy in classification tasks](https://arxiv.org/pdf/2006.07322.pdf)
 * [Model evaluation, model selection, and algorithm selection in machine learning](https://arxiv.org/pdf/1811.12808.pdf)
+* [Multi-tenant GPU Clusters for Deep Learning Workloads: Analysis and Implications](https://www.microsoft.com/en-us/research/uploads/prod/2018/05/gpu_sched_tr.pdf)
 
 ## SoK Papers
 [SoK](https://www.jsys.org/type_SoK/) papers are important.
