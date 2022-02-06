@@ -9,6 +9,7 @@
 * [Model evaluation, model selection, and algorithm selection in machine learning](https://arxiv.org/pdf/1811.12808.pdf)
 * [Multi-tenant GPU Clusters for Deep Learning Workloads: Analysis and Implications](https://www.microsoft.com/en-us/research/uploads/prod/2018/05/gpu_sched_tr.pdf)
 * [Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers](https://arxiv.org/pdf/2109.10686.pdf)
+* [EfficientNetV2: Smaller Models and Faster Training](https://arxiv.org/pdf/2104.00298.pdf)
 
 ## SoK Papers
 [SoK](https://www.jsys.org/type_SoK/) papers are important.
