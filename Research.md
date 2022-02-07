@@ -10,6 +10,8 @@
 * [Multi-tenant GPU Clusters for Deep Learning Workloads: Analysis and Implications](https://www.microsoft.com/en-us/research/uploads/prod/2018/05/gpu_sched_tr.pdf)
 * [Scale Efficiently: Insights from Pre-training and Fine-tuning Transformers](https://arxiv.org/pdf/2109.10686.pdf)
 * [EfficientNetV2: Smaller Models and Faster Training](https://arxiv.org/pdf/2104.00298.pdf)
+* [Why Do Better Loss Functions Lead to Less Transferable Features?](https://openreview.net/forum?id=8twKpG5s8Qh)
+* [Do Better ImageNet Models Transfer Better?](https://arxiv.org/pdf/1805.08974.pdf)
 
 ## SoK Papers
 [SoK](https://www.jsys.org/type_SoK/) papers are important.
