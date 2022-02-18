@@ -19,3 +19,8 @@ The current setup is for **Spring 2022** and may change accordingly in future se
    * [Zoom link](https://us02web.zoom.us/j/89525813783?pwd=TC9xTUVLNnU2M3NXVjUwNnRKelFEUT09)
    * Meeting ID: 895 2581 3783
    * Passcode: sbBq3A
+
+### Research Presentation
+Research presentations are expected to happen from time to time in the group meeting, but not everyweek.
+* Sonam (Feb 18, 2022): [Control and Optimisation of Stochastic Systems (Part 2)](https://pjamshid-nas.us6.quickconnect.to/vs/sharing/nT3s55MM#!bW92aWUtMw==)
+* Sonam (Feb 11, 2022): [Control and Optimisation of Stochastic Systems (Part 1)](https://pjamshid-nas.us6.quickconnect.to/vs/sharing/nT3s55MM#!bW92aWUtNA==)
