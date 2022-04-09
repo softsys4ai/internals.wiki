@@ -1,70 +1,6 @@
 # Lab info
 M. Bert Storey Engineering And Innovation Center, room# 2212 & 1211
 
-# Group info 
-*New students and postdocs: Please write your contact info here.*
-### Pooyan Jamshidi
-
-web: https://pooyanjamshidi.github.io/
-
-GitHub: pooyanjamshidi
-
-Skype: pooyan.jamshidi
-
-Office: 2207
-
-Emergency Phone number: +1 (412) 519-8405
-
-
-### Shahriar Iqbal
-email: miqbal@email.sc.edu 
-
-github: iqbal128855
-
-Web: https://iqbal128855.github.io/
-
-Skype: mdshahriariqbal
-
-Office: 2212
-
-Emergency Phone Number: +1 (803)-626-3123
-
-
-### Jianhai Su (Kevin)
-
-Web: https://oceank.github.io/
-
-Email: suj@email.sc.edu
-
-Github account: oceank
-
-Mobile phone: +1(803)-381-1581
-
-Office: Room 2212, Storey Innovation Center
-
-
-### Ying Meng
-
-Web: https://meng2010.github.io/
-
-Email: ymeng@email.sc.edu
-
-Github account: meng2010
-
-Office: Room 1211, Storey Innovation Center
-
-### Md Abir Hossen
-email: mhossen@email.sc.edu 
-
-github: abirhossen786
-
-Web: https://cse.sc.edu/~mhossen/
-
-Office: 2212
-
-Emergency Phone Number: +1 (605)-891-5018
-
-
 ## Tools and misc
 
 ### Web pages and CV
@@ -79,11 +15,11 @@ It is worth tracking certain events for your web page or CV. This does not have 
  * Teaching: TAing, guest lectures etc
  * Awards
 
-Having a blog or Twitter account or similar visible on your web page does not hurt
+Having a blog or Twitter account or similar visible on your web page does not hurt.
 
-### Github
+### GitHub
 
-I recommend hosting projects on GitHub. You can create private repositories on the [lab GitHub](https://github.com/softsys4ai). In addition to the function as a collaboration tool, this serves as a log and backup. Please learn how to use Git fluently (branches, forking, merging, stashing, etc). 
+I recommend hosting projects on GitHub. You can create private repositories on the [lab GitHub](https://github.com/softsys4ai). In addition to the function as a collaboration tool, this serves as a log and backup. Please learn how to use Git fluently (branches, forking, merging, stashing, etc.). 
 
 I recommend using GitHub features like issue tracking and wikis where appropriate.
 
