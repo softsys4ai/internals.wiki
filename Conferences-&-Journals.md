@@ -1,7 +1,7 @@
 Deadlines:
-- Systems: http://www.cs.technion.ac.il/~dan/index_sysvenues_deadline.html
-- AI/ML: https://aideadlin.es/?sub=ML
-- Security: https://sec-deadlines.github.io/
+- [Systems](http://www.cs.technion.ac.il/~dan/index_sysvenues_deadline.html)
+- [AI/ML](https://aideadlin.es/?sub=ML)
+- [Security](https://sec-deadlines.github.io/)
 
 
 Here is a list of conferences that we typically submit:
