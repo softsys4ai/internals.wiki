@@ -29,7 +29,7 @@ Here is a list of conferences that we typically submit:
 16. ICPE (Mid October)
 
 ### AI/ML:
-17. NIPS (Mid May)
+17. NeurIPS (Mid May)
 18. ICML (early February)
 19. ICLR (Late September)
 20. AAAI (Late August)
