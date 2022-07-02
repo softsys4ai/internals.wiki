@@ -7,5 +7,5 @@
 * [How Are Award-winning Systems Research Artifacts Prepared](https://www.sigops.org/2021/how-are-award-winning-systems-research-artifacts-prepared-part-1/)
 * [Communicating with Interactive Articles](https://distill.pub/2020/communicating-with-interactive-articles/)
 * [How to maximize the impact of your research](https://medium.com/vision-of-seeing/how-to-maximize-the-impact-of-your-research-f431d3c67e8d)
-* [Andrew Huberman: Neuralscience](https://www.youtube.com/channel/UC2D2CMWXMOVWx7giW1n3LIg)
+* [Andrew Huberman: Neuroscience](https://www.youtube.com/channel/UC2D2CMWXMOVWx7giW1n3LIg)
 * [Commoditize the Complement of Your Research](https://rachitnigam.com/post/commoditize-your-research-complement/)
