@@ -75,7 +75,7 @@ Here are some good examples:
 * https://github.com/lintool/guide/blob/master/writing-pet-peeves.md#polish
 * https://dritchie.github.io/2017/10/12/three-phase-paper-writing.html
 * For systems papers: https://counterfac.medium.com/how-to-write-good-systems-papers-b6ef3b7043ff
-
+* Tips for doing research, including paper writing (highly recommend it): https://github.com/jbhuang0604/awesome-tips
 
 ## Homepage
 All Ph.D. students should have a nice homepage, here are some useful templates:
