@@ -303,6 +303,8 @@ You should be able to open a python interpreter to ensure tensorflow is running.
 
 -- command: pip3 install keras
 
+# How to set up a reverse ssh tunnel
+
 ## Step 1: Set up the GPU server
 Create, in the GPU server (OS is Ubuntu), there is a sudo user, aisys, and there is a pair of private-public keys associated with the user aisys. That is, inside the campus network, one can access the GPU server by using the private key for the user aisys.
 
