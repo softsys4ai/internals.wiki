@@ -65,7 +65,8 @@ To access the above machines, you need to be inside in the usc campus network fi
    > `ssh -i <private_key_to_proxy_server> aisys@54.197.93.250`
 
 * Step 2: Use the existing reverse ssh tunnel to connect to the GPU server using the user account, aisys
-   > `ssh -p 22122  aisys@localhost`
+   > `ssh -p 22122  aisys@localhost` \
+It will ask for a password, use `lab2212`
 
 * Step 3: Switch to your user account in the GPU server 
    > `su - <your username>`
