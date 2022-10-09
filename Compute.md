@@ -62,7 +62,9 @@ To access the above machines, you need to be inside in the usc campus network fi
 
 ## Access to GPU server
 * Step 1: log in to the ssh proxy server using the account. 54.197.93.250 is the IP of the proxy server and may be updated. Please ensure that the IP and the private key are up to date before issuing the connection.
-   > `ssh -i <private_key_to_proxy_server> aisys@54.197.93.250`
+   > `ssh -i <private_key_to_proxy_server> aisys@54.197.93.250` \
+USC users: you can directly connect to the GPU server using the USC vpn using the following:
+   > `ssh aisys@129.252.131.32` 
 
 * Step 2: Use the existing reverse ssh tunnel to connect to the GPU server using the user account, aisys
    > `ssh -p 22122  aisys@localhost` \
