@@ -1,4 +1,6 @@
 ## Empirical Papers
+In addition to theoretical work, empirical studies are important to advance any scientific field. However, it is always difficult to pose the right questions or define meaningful hypotheses, to design experiment that answer the questions or validate hypotheses, and to discuss the observations. Here, we collected good empirical works in ML and Systems community. 
+* [ARE ALL LAYERS CREATED EQUAL?](https://arxiv.org/pdf/1902.01996.pdf)
 * [Cancellation in Systems: An Empirical Study of Task Cancellation Patterns and Failures](https://www.usenix.org/conference/osdi22/presentation/sethi)
 * [The Effects of Regularization and Data Augmentation are Class Dependent](https://arxiv.org/abs/2204.03632)
 * [MLaaS in the Wild](https://home.cse.ust.hk/~weiwa/papers/weng-nsdi22.pdf)
