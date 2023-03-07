@@ -90,6 +90,25 @@ When transferring files into the data-archiving server, copy/move your files to 
 
 When transferring files to the GPU server, if you can access to the campus network, you can use the command ‘scp’ with your credential in the GPU server. But if can not access to the campus network, you can login the web portal of the data-archiving server, open ‘File Station’ and then drag files into your folder under the shared directory ‘DataTransfer’.
 
+## For Admin
+Allow user to run specific `sudo` command: 
+
+First run
+- `sudo visudo`
+
+Next, add the line below:
+- `[user-name] ALL=(ALL) NOPASSWD: /path/to/command, /path/to/command2, /path/to/command3`
+
+For example, giving an user john to run `mount` command with `sudo`:
+- `john ALL=(ALL) NOPASSWD: /usr/bin/mount`
+
+Giving an user-group the above access:
+- `%[group-name] ALL=(ALL) NOPASSWD: /usr/bin/mount`
+
+To find the `command` path:
+- `which [command]`
+
+
 
 # RCI
 
