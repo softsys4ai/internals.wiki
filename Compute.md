@@ -80,6 +80,9 @@ It will ask for a password, use `lab2212`
 ## To reserve GPUs resources
 Please update the Google sheet, [Resource_Reservation_on_GPU_Server](https://docs.google.com/spreadsheets/d/1Hf3_9NI1RZkJTQ0SLZ0nRWAN7qsdBhjKU5mAvP-jiic/edit#gid=0), and send a message in the slack channel, gpu-reservation, if your reservation will be more than one week or will take over all GPUs.
 
+## For Admin
+To mount the 3.5TB storage: `sudo mount /dev/sda1 /home/aisysStorage` run from the `root dir` 
+
 ## Data Transfer
 Inside /nfs/general/ in the GPU server, there is a folder under your username. This folder can be used to automatically transfer your files between the GPU workstation and the data-archiving server, which can be accessed through a web portal (https://pjamshid-nas.us6.quickconnect.to/).
 
