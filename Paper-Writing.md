@@ -6,7 +6,7 @@ If you do not know latex, you will have to eventually learn it. We write all pap
 
 I recommend creating and curating a single BibTeX file that you can use up to your thesis, look at mine [here](https://github.com/pooyanjamshidi/mybibliography) as an example. Whenever you add an entry to the BibTeX file, ensure its completeness and consistency (e.g., use a consistent style to name and abbreviate conference proceedings). I recommend using string constants for conference names and publishers. I also recommend providing consistent keys that you can remember or that follow specific patterns; I use ABC:CONF12 where ABC is the first letters of all last names of all authors, and CONF12 is the abbreviation for the conference/journal and year. I learned it from my advisor Christian Kaestner (CMU).
 
-**Sublime Text** has a pretty decent editor for Mac and other platforms (look at instructions on how to use forward and backward navigation between Tex file and pdf). I would recommend using **Overleaf** to share the draft of your papers with me. 
+**Sublime Text** has a pretty decent editor for Mac and other platforms (look at instructions on how to use forward and backward navigation between Tex file and PDF). I would recommend using **Overleaf** to share the draft of your papers with me. 
 
 When it comes to writing your thesis, you may want to look at resources [here](http://gradschool.sc.edu/students/latex.asp?page=acad&sub=etd), [here](https://github.com/Inventitech/phd-thesis-template), and [here](https://github.com/romain-jacob/doctoral-thesis/).
 
@@ -40,15 +40,19 @@ Make sure you are aware of the current utilities I keep [here](https://github.co
 * Citing software: https://www.ctan.org/tex-archive/macros/latex/contrib/biblatex-contrib/biblatex-software
 * https://kconrad.math.uconn.edu/blurbs/proofs/writingtips.pdf
 * http://www.covingtoninnovations.com/mc/WriteThinkLearn.pdf
+* https://math.mit.edu/~notlaw/piiUJM2.pdf
+* https://arxiv.org/pdf/1612.04888.pdf
+* https://entropiesschool.sciencesconf.org/data/How_to_Write_Mathematics.pdf
+* https://www.robots.ox.ac.uk/~phst/Style/Ten_Rules.pdf
 
 ## Other tools
 
-Be open to learning new programming languages (e.g. try functional programming).
+Be open to learning new programming languages (e.g., try functional programming).
 
-Google docs is great for drafts and collaborative editing.
+Google Docs is great for drafts and collaborative editing.
 
 ## Project website
-I would strongly suggest, for each of your projects, you should create a website, e.g. [Athena](https://softsys4ai.github.io/athena/). There are tools for this, such as Jekyll and templates:
+I would strongly suggest, for each of your projects, you should create a website, e.g., [Athena](https://softsys4ai.github.io/athena/). There are tools for this, such as Jekyll and templates:
 * http://peterdesmet.com/petridish/
 
 Here are some good examples:
