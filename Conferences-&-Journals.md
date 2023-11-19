@@ -27,10 +27,12 @@ Here is a list of conferences that we typically submit:
 14. DEBS (Early Feb)
 15. ISCA (Early December)
 16. APSys (Workshop, Early June)
+17. APOCS (SIAM Symposium on Algorithmic Principles of Computer Systems)
 
 ### Systems Journals:
 - [ACM Transactions on Computer Systems (TOCS)](http://www.acm.org/tocs)
 - [The PACM Series on Measurement and Analysis of Computing Systems](http://pomacs.acm.org/)
+- JSys
 
 ### Performance:
 16. ICPE (Mid October)
