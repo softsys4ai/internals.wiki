@@ -1,4 +1,5 @@
 Deadlines:
+- [Systems and Architecture](https://casys-kaist.github.io/?sub=ARCH,SYS,ML,OTHER,TBD)
 - [Systems](http://www.cs.technion.ac.il/~dan/index_sysvenues_deadline.html)
 - [Systems and Arch](https://casys-kaist.github.io/?sub=ARCH,SYS,OTHER,TBD)
 - [AI/ML](https://aideadlin.es/?sub=ML)
